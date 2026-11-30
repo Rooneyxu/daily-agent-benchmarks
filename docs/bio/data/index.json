@@ -1,25 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T13:39:04Z",
-  "total": 260,
+  "generated_at": "2026-11-30T15:55:49Z",
+  "total": 262,
   "counts": {
     "topics": {
-      "general_text": 99,
+      "general_text": 100,
+      "biosafety": 21,
       "experiment_agent": 73,
-      "multimodal": 68,
-      "biosafety": 20
+      "multimodal": 68
     },
     "contribution_types": {
-      "new_benchmark": 216,
+      "new_benchmark": 218,
       "audit": 19,
       "methodology": 25
     },
     "kinds": {
-      "paper": 260
+      "paper": 262
     },
     "evaluation_contexts": {
-      "beneficial_capability": 240,
-      "biosecurity_misuse": 20
+      "beneficial_capability": 241,
+      "biosecurity_misuse": 21
     }
   },
   "topic_labels": {
@@ -59,18 +59,18 @@
       "source": "arxiv",
       "name": "arXiv",
       "status": "success",
-      "started_at": "2026-11-29T13:39:34Z",
-      "finished_at": "2026-11-29T13:40:05Z",
-      "discovered": 17,
-      "published": 12,
+      "started_at": "2026-11-30T15:56:26Z",
+      "finished_at": "2026-11-30T15:56:53Z",
+      "discovered": 21,
+      "published": 15,
       "error": ""
     },
     {
       "source": "europepmc",
       "name": "Europe PMC",
       "status": "failed",
-      "started_at": "2026-11-29T13:40:05Z",
-      "finished_at": "2026-11-29T13:40:52Z",
+      "started_at": "2026-11-30T15:56:53Z",
+      "finished_at": "2026-11-30T15:58:08Z",
       "discovered": 0,
       "published": 0,
       "error": "The read operation timed out"
@@ -79,28 +79,28 @@
       "source": "biorxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-11-29T13:40:52Z",
-      "finished_at": "2026-11-29T13:41:50Z",
-      "discovered": 957,
-      "published": 64,
+      "started_at": "2026-11-30T15:58:08Z",
+      "finished_at": "2026-11-30T16:02:42Z",
+      "discovered": 919,
+      "published": 66,
       "error": ""
     },
     {
       "source": "medrxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-11-29T13:41:50Z",
-      "finished_at": "2026-11-29T13:42:00Z",
-      "discovered": 175,
-      "published": 16,
+      "started_at": "2026-11-30T16:02:42Z",
+      "finished_at": "2026-11-30T16:03:25Z",
+      "discovered": 173,
+      "published": 15,
       "error": ""
     },
     {
       "source": "openreview",
       "name": "OpenReview",
       "status": "failed",
-      "started_at": "2026-11-29T13:42:00Z",
-      "finished_at": "2026-11-29T13:42:00Z",
+      "started_at": "2026-11-30T16:03:25Z",
+      "finished_at": "2026-11-30T16:03:25Z",
       "discovered": 0,
       "published": 0,
       "error": "Client error '400 Bad Request' for url 'https://api2.openreview.net/notes/search?query=benchmark+biology&content=all&sort=tmdate%3Adesc&limit=200'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
@@ -112,6 +112,14 @@
       "count": 1,
       "entry_ids": [
         "doi:10.64898/2026.11.20.768002"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "count": 2,
+      "entry_ids": [
+        "arxiv:2611.37284",
+        "arxiv:2611.37235"
       ]
     },
     {
@@ -1159,6 +1167,155 @@
       "contribution_type": "new_benchmark"
     },
     {
+      "id": "arxiv:2611.37284",
+      "slug": "arxiv-2611-37284-fd63ab0042",
+      "kind": "paper",
+      "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+      "abstract": "Understanding how neuromuscular impairments affect gait and functional outcomes is a key goal of cerebral palsy research. Identifying these causal relationships requires careful interpretation of clinical data, domain knowledge, and modeling assumptions. Large language models (LLMs) offer a potential source of this background knowledge, but their responses may lack the specialized information and supporting evidence needed for reliable causal judgments. Retrieval from scientific literature provides supplementary domain knowledge and evidence to inform these judgments. We investigate this approach through a comparative study of retrieval-free LLMs, text-based retrieval, and graph-based retrieval, using a curated corpus of cerebral palsy literature and two causal discovery benchmarks involving metabolic power and gait kinematics. Results show that retrieval improves performance on the metabolic power task but does not outperform retrieval-free reasoning on the gait kinematics task, indicating improved causal discovery in some settings, but inconsistent benefits across tasks, and that additional context does not necessarily improve performance. These findings highlight both the value and limitations of scientific literature as a source of knowledge for LLM-based causal discovery in cerebral palsy.",
+      "authors": [
+        "Amana Batool",
+        "Zhangchi Qiu",
+        "Christopher P. Carty",
+        "Michael Schwartz",
+        "Alan Wee-Chung Liew"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-27T11:18:53+00:00",
+      "updated_at": "2026-11-27T11:18:53+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.37284"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37284v1",
+        "pdf": "https://arxiv.org/pdf/2611.37284v1",
+        "html": "https://arxiv.org/html/2611.37284"
+      },
+      "evidence": [
+        {
+          "term": "benchmark",
+          "excerpt": "of retrieval-free LLMs, text-based retrieval, and graph-based retrieval, using a curated corpus of cerebral palsy literature and two causal discovery benchmarks involving metabolic power and gait kinematics. Results show that retrieval improves performance on the metabolic power task but does not outperform retrieval-free reasoning on the gait kinematics task, indicating improved causal discovery",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37284"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "fect gait and functional outcomes is a key goal of cerebral palsy research. Identifying these causal relationships requires careful interpretation of clinical data, domain knowledge, and modeling assumptions. Large language models (LLMs) offer a potential source of this background knowledge, but their responses may lack the specialized information and supporting evidence needed for reliable caus",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37284"
+        }
+      ],
+      "related_benchmarks": [
+        "CausalGraphBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 13,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "4768748b78b0494dcdc9e0ff3064d1a8491c39babf1eb876d125ef531d0a803e",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.37235",
+      "slug": "arxiv-2611-37235-0cce4070ce",
+      "kind": "paper",
+      "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+      "abstract": "We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of the document content is sampled, then rendered into natural language under genre- and language-specific style constraints. All documents are annotated with direct (PII) and indirect (IPI) identifier spans (IAA with alpha = 0.91 and alpha = 0.58, respectively), and each identifier type is assigned a multi-dimensional re-identification risk profile grounded in GDPR and HIPAA. We report baseline de-identification performance of F1 = 0.72 and present a prototype tool that links missed identifiers to their risk profiles to support manual inspection of residual risk. The benchmark thus combines three European languages, eight healthcare genres, and a fine-grained, regulation-grounded risk taxonomy for every identifier type. Data, models and code are open-source and can be found on Hugging Face and GitHub.",
+      "authors": [
+        "Christoph Otto",
+        "Antonin Meyer",
+        "Vera Czehmann",
+        "Matthieu Le Cauchois",
+        "Adèle Lutun",
+        "Katharina Kersting",
+        "Elisabeth Eberle",
+        "Sebastian Möller",
+        "Lisa Raithel"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-27T10:48:30+00:00",
+      "updated_at": "2026-11-27T10:48:30+00:00",
+      "priority": "P1",
+      "categories": [
+        "biosafety"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.37235"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37235v1",
+        "pdf": "https://arxiv.org/pdf/2611.37235v1",
+        "code": "https://github.com/DFKI-NLP/vestige",
+        "html": "https://arxiv.org/html/2611.37235"
+      },
+      "evidence": [
+        {
+          "term": "We present VESTIGE, a multilingual benchmark",
+          "excerpt": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulat",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        },
+        {
+          "term": "dataset comprises",
+          "excerpt": "VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        },
+        {
+          "term": "medical",
+          "excerpt": "text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of the document content is sampled, then rendered into natural language under genre- and language-specific style constraints. All d",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "ing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of the document content is sampled, then rendered into natural language under g",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        },
+        {
+          "term": "healthcare",
+          "excerpt": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        },
+        {
+          "term": "risk assessment",
+          "excerpt": "iagnoses. [[SECTION 8 Conclusion]] 8 Conclusion We introduced VESTIGE , a multilingual benchmark for clinical de-identification and re-identification risk assessment, covering German, French, and English across eight healthcare genres used in production. The two-stage pipeline produces synthetic documents with controllable style and content, and the annotation scheme provides span-level PII and IPI lab",
+          "location": "8 Conclusion",
+          "source_url": "https://arxiv.org/html/2611.37235"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "biosecurity_misuse"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 22,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "e8391c1c264705f3ae3d772e19e7a4affc00d4d6b3bb444fcf5c809d3371e752",
+      "is_seed": false,
+      "topic": "biosafety",
+      "contribution_type": "new_benchmark"
+    },
+    {
       "id": "arxiv:2611.34465",
       "slug": "arxiv-2611-34465-aa68539519",
       "kind": "paper",
@@ -1347,7 +1504,7 @@
         "beneficial_capability"
       ],
       "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
-      "match_score": 16,
+      "match_score": 14,
       "extraction_status": "complete",
       "extraction_error": "",
       "content_hash": "1679c2c99bb2f523e2c4f97ee67c83f870b0cea9834943a747a3e014a7f56086",
@@ -1558,7 +1715,7 @@
         "beneficial_capability"
       ],
       "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
-      "match_score": 29,
+      "match_score": 25,
       "extraction_status": "complete",
       "extraction_error": "",
       "content_hash": "8282a40765dc348ae0cc7a6f4f5805fd3876d385ece0a8b741d1cf4428c89e5d",
