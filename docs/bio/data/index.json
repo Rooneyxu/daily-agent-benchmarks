@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T15:55:49Z",
-  "total": 262,
+  "generated_at": "2026-12-01T22:56:18Z",
+  "total": 267,
   "counts": {
     "topics": {
-      "general_text": 100,
+      "general_text": 105,
       "biosafety": 21,
       "experiment_agent": 73,
       "multimodal": 68
     },
     "contribution_types": {
-      "new_benchmark": 218,
-      "audit": 19,
+      "new_benchmark": 222,
+      "audit": 20,
       "methodology": 25
     },
     "kinds": {
-      "paper": 262
+      "paper": 267
     },
     "evaluation_contexts": {
-      "beneficial_capability": 241,
+      "beneficial_capability": 246,
       "biosecurity_misuse": 21
     }
   },
@@ -58,55 +58,66 @@
     {
       "source": "arxiv",
       "name": "arXiv",
-      "status": "success",
-      "started_at": "2026-11-30T15:56:26Z",
-      "finished_at": "2026-11-30T15:56:53Z",
-      "discovered": 21,
-      "published": 15,
-      "error": ""
+      "status": "failed",
+      "started_at": "2026-12-01T22:56:53Z",
+      "finished_at": "2026-12-01T22:56:54Z",
+      "discovered": 0,
+      "published": 0,
+      "error": "Client error '403 Forbidden' for url 'https://export.arxiv.org/api/query?search_query=%28ti%3Abenchmark+OR+ti%3Abench+OR+ti%3A%22evaluation+suite%22%29+AND+%28all%3Abiomedical+OR+all%3Amedical+OR+all%3Aclinical%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "europepmc",
       "name": "Europe PMC",
-      "status": "failed",
-      "started_at": "2026-11-30T15:56:53Z",
-      "finished_at": "2026-11-30T15:58:08Z",
-      "discovered": 0,
-      "published": 0,
-      "error": "The read operation timed out"
+      "status": "success",
+      "started_at": "2026-12-01T22:56:54Z",
+      "finished_at": "2026-12-01T22:58:59Z",
+      "discovered": 99,
+      "published": 56,
+      "error": ""
     },
     {
       "source": "biorxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-11-30T15:58:08Z",
-      "finished_at": "2026-11-30T16:02:42Z",
-      "discovered": 919,
-      "published": 66,
+      "started_at": "2026-12-01T22:58:59Z",
+      "finished_at": "2026-12-01T23:00:10Z",
+      "discovered": 1189,
+      "published": 96,
       "error": ""
     },
     {
       "source": "medrxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-11-30T16:02:42Z",
-      "finished_at": "2026-11-30T16:03:25Z",
-      "discovered": 173,
-      "published": 15,
+      "started_at": "2026-12-01T23:00:10Z",
+      "finished_at": "2026-12-01T23:00:30Z",
+      "discovered": 228,
+      "published": 25,
       "error": ""
     },
     {
       "source": "openreview",
       "name": "OpenReview",
       "status": "failed",
-      "started_at": "2026-11-30T16:03:25Z",
-      "finished_at": "2026-11-30T16:03:25Z",
+      "started_at": "2026-12-01T23:00:30Z",
+      "finished_at": "2026-12-01T23:00:30Z",
       "discovered": 0,
       "published": 0,
       "error": "Client error '400 Bad Request' for url 'https://api2.openreview.net/notes/search?query=benchmark+biology&content=all&sort=tmdate%3Adesc&limit=200'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
     }
   ],
   "days": [
+    {
+      "date": "2026-11-30",
+      "count": 5,
+      "entry_ids": [
+        "doi:10.64898/2026.11.30.26369044",
+        "doi:10.64898/2026.11.28.769931",
+        "doi:10.64898/2026.11.28.769826",
+        "doi:10.64898/2026.07.22.26358688",
+        "doi:10.1007/s10916-026-02492-0"
+      ]
+    },
     {
       "date": "2026-11-28",
       "count": 1,
@@ -1074,6 +1085,393 @@
   ],
   "entries": [
     {
+      "id": "doi:10.64898/2026.11.30.26369044",
+      "slug": "doi-10-64898-2026-11-30-26369044-b83ac27aeb",
+      "kind": "paper",
+      "title": "Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot)",
+      "abstract": "Objectives: Most evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical scenarios in English. To our knowledge, no study has assessed such tools on the questions that French healthcare professionals actually ask. We assessed the quality of the answers of MedGPT, a retrieval-augmented medical AI agent, to real general practice questions asked by its users. Study Design and Setting: We included anonymised questions posted on MedGPT by healthcare professionals from January to May 2026. MedGPT's answers are based on over 200 reference materials, including French national guidance and learned-society guidelines. Each answer was independently assessed for clinical utility, completeness and for errors and hallucinations by three senior physicians. Answers with at least one potentially severe rating were then reviewed jointly by the three physicians. The main outcome measure was a clinically acceptable answer, defined as useful, at least nearly complete, and which did not contain any major error or major hallucination. Results: We included 150 question-answer pairs, among which 144 were analysed (432 assessments). Most questions concerned treatment (56% of assessments) or diagnosis (34%). Following adjudication, 132/143 (92.3%, 95% CI 86.8-95.7) answers were deemed clinically acceptable. No major error was confirmed (0/144, 95% CI 0-2.6). One answer contained a major hallucination and another was potentially dangerous because of how it prioritised its advice. The proportion of answers rated useful and exhaustive decreased with the complexity of the questions (77% to 54% of assessments), whereas the proportion of acceptable answers remained stable. Conclusion: In this evaluation of a medical AI agent on real questions from French healthcare professionals, most answers were clinically acceptable and potentially severe problems were rare. As performance approaches a ceiling, evaluations based solely on the quality of answers to clinical questions are likely to become increasingly unable to differentiate between tools. The next step is therefore to assess their impact on clinical decision-making.",
+      "authors": [
+        "Martin, G. L.",
+        "Thiebaud, P.-C.",
+        "Joseph, J.-P.",
+        "Berdai, D.",
+        "Letinier, L."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "updated_at": "2026-11-30T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by_nc",
+      "identifiers": {
+        "doi": "10.64898/2026.11.30.26369044"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full"
+      },
+      "evidence": [
+        {
+          "term": "medical",
+          "excerpt": "Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot) Objectives: Most evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical s",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full"
+        },
+        {
+          "term": "clinical",
+          "excerpt": ") Objectives: Most evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical scenarios in English. To our knowledge, no study has assessed such tools on the questions that French healthcare professionals actually ask. We assessed the quality of the answers of MedGPT, a retrieval-augmented medical AI agent, to real",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full"
+        },
+        {
+          "term": "healthcare",
+          "excerpt": "general practice questions in France (ASIMOV-Pilot) Objectives: Most evaluations of generative artificial intelligence (AI) decision support used by healthcare professionals are based on questions or clinical scenarios in English. To our knowledge, no study has assessed such tools on the questions that French healthcare professionals actually ask. We assessed the quality of the answers of MedGPT,",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 13,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.11.30.26369044.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "2e860cfb6ad4a321c37cc53ce3896ae4f09473d3e14795377f693da92afa53f6",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.28.769931",
+      "slug": "doi-10-64898-2026-11-28-769931-4c2adbb679",
+      "kind": "paper",
+      "title": "CellProtocolBench: Benchmarking Language Models for Cell Culture Protocol Understanding, Generation, and Faithful Parsing",
+      "abstract": "Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We introduce CellProtocolBench, an expert-reviewed benchmark linking 74 adherent-cell standard operating procedures (SOPs) to 1,406 understanding and generation tasks and whole-protocol parsing references. Two tracks share source identities but preserve distinct information conditions: Track U evaluates protocol understanding and generation, whereas Track P evaluates source-conditioned structural fidelity. We compare nine model configurations from seven families under no retrieval, internal retrieval from 61 development SOPs, and external retrieval from 9,954 biological protocol records. On the 13-source held-out cohort, retrieval effects depend on the model, task and metric: internal context increases generation step recall for several configurations, while external context can improve error detection without improving procedural coverage. Random-context and source-provided controls distinguish reference relevance from information availability. Parsing results reveal a substantial gap between source interpretation and reliable canonical mapping. Complementary source-only and structural evaluations reveal discrepancies that interface validity alone cannot capture. Bounded recovery studies measure repairability separately from fixed-budget model performance. CellProtocolBench provides source-linked data, reproducible comparisons and diagnostic analyses for evaluating procedural language models.",
+      "authors": [
+        "Zheng, J.",
+        "Xu, X.",
+        "Tang, H.",
+        "Li, X.",
+        "Wu, C.",
+        "Gao, Z.",
+        "Huang, S.",
+        "He, L.",
+        "Liu, H.",
+        "Yi, D."
+      ],
+      "source": "biorxiv",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "updated_at": "2026-11-30T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.11.28.769931"
+      },
+      "links": {
+        "abs": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931",
+        "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full.pdf",
+        "html": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+      },
+      "evidence": [
+        {
+          "term": "We introduce CellProtocolBench",
+          "excerpt": "rsing Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We introduce CellProtocolBench, an expert-reviewed benchmark linking 74 adherent-cell standard operating procedures (SOPs) to 1,406 understanding and generation tasks and whole-protocol parsing references. Two tracks share source identities but preserve distinct informa",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        },
+        {
+          "term": "We introduce CellProtocolBench, an expert-reviewed benchmark",
+          "excerpt": "rsing Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We introduce CellProtocolBench, an expert-reviewed benchmark linking 74 adherent-cell standard operating procedures (SOPs) to 1,406 understanding and generation tasks and whole-protocol parsing references. Two tracks share source identities but preserve distinct information conditions: Track U evalu",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "CellProtocolBench: Benchmarking Language Models for Cell Culture Protocol Understanding, Generation, and Faithful Parsing Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        },
+        {
+          "term": "benchmarking",
+          "excerpt": "CellProtocolBench: Benchmarking Language Models for Cell Culture Protocol Understanding, Generation, and Faithful Parsing Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We in",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        },
+        {
+          "term": "biological",
+          "excerpt": "pare nine model configurations from seven families under no retrieval, internal retrieval from 61 development SOPs, and external retrieval from 9,954 biological protocol records. On the 13-source held-out cohort, retrieval effects depend on the model, task and metric: internal context increases generation step recall for several configurations, while external context can improve error detection wi",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        },
+        {
+          "term": "laboratory",
+          "excerpt": "CellProtocolBench: Benchmarking Language Models for Cell Culture Protocol Understanding, Generation, and Faithful Parsing Laboratory protocol evaluation must distinguish task performance from faithful conversion of a complete procedure into structured instructions. We introduce CellProtocolBench, an expert-reviewed benchmark linking 74 adherent-cell standard operating p",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full"
+        }
+      ],
+      "related_benchmarks": [
+        "CellProtocolBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 24,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.biorxiv.org/content/10.64898/2026.11.28.769931.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "30ee06d80a55e89c53507bba19532fd6731dfc6c4e112b62d77384a93974245d",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.28.769826",
+      "slug": "doi-10-64898-2026-11-28-769826-dd22231691",
+      "kind": "paper",
+      "title": "A self-evolving agentic AI system for spatial multi-omics analysis",
+      "abstract": "Agentic AI systems have shown promising capability in bioinformatics and genomics analysis, however, their capacity is limited to automating standard pipelines for well-established assays and tasks. Genomics assay technologies advance rapidly to profile more molecular readouts at finer spatial resolution, faster than existing agentic AI systems can adapt. We present ConTexture, a self-evolving agentic AI framework designed to adapt to new spatial multi-omics assays beyond the training data of its backbone large language model (LLM), by autonomously composing analysis procedures through skill evolution and expanding its environment with new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark for spatial multi-omics analysis, spanning 35 tasks across seven assay platforms. On CoAxBench, ConTexture passed every check on 81.0% of task runs, against 68.6% for the runner-up system, and it performed comparably to existing systems on four published single-omics and non-spatial benchmarks. On two new assay technologies, Slide-GoTags and Patho-DBiT, ConTexture reproduced the published analyses from their stated steps and proposed and tested biological hypotheses of its own, by autonomously adapting to the unseen assay technology and expanding its environment with suitable packages. Together, ConTexture and CoAxBench provide valuable tools for accelerating scientific discovery in complex spatial assays.",
+      "authors": [
+        "Qu, Y.",
+        "Cui, Y.",
+        "Konz, N.",
+        "Xu, Y.",
+        "Wang, S.",
+        "Chen, T.",
+        "Deng, Y.",
+        "Long, Q."
+      ],
+      "source": "biorxiv",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "updated_at": "2026-11-30T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.11.28.769826"
+      },
+      "links": {
+        "abs": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826",
+        "pdf": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full.pdf",
+        "html": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+      },
+      "evidence": [
+        {
+          "term": "we present CoAxBench",
+          "excerpt": ", by autonomously composing analysis procedures through skill evolution and expanding its environment with new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark for spatial multi-omics analysis, spanning 35 tasks across seven assay platforms. On CoAxBench, ConTexture passed every check on 81.0% of task runs, against 68.6% for the runner-up system, and it performed comp",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "we present CoAxBench, the first agentic benchmark",
+          "excerpt": ", by autonomously composing analysis procedures through skill evolution and expanding its environment with new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark for spatial multi-omics analysis, spanning 35 tasks across seven assay platforms. On CoAxBench, ConTexture passed every check on 81.0% of task runs, against 68.6% for the runner-up system, and it performed comparably to existing systems on",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark",
+          "excerpt": "of its backbone large language model (LLM), by autonomously composing analysis procedures through skill evolution and expanding its environment with new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark for spatial multi-omics analysis, spanning 35 tasks across seven assay platforms. On CoAxBench, ConTexture passed every check on 81.0% of task runs, against 68.6% for the runner-up system, and it performed comparably to existing systems on",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "cedures through skill evolution and expanding its environment with new bioinformatics tools. Complementarily, we present CoAxBench, the first agentic benchmark for spatial multi-omics analysis, spanning 35 tasks across seven assay platforms. On CoAxBench, ConTexture passed every check on 81.0% of task runs, against 68.6% for the runner-up system, and it performed comparably to existing systems on",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "of task runs, against 68.6% for the runner-up system, and it performed comparably to existing systems on four published single-omics and non-spatial benchmarks. On two new assay technologies, Slide-GoTags and Patho-DBiT, ConTexture reproduced the published analyses from their stated steps and proposed and tested biological hypotheses of its own, by autonomously adapting to the unseen assay techno",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "biological",
+          "excerpt": "two new assay technologies, Slide-GoTags and Patho-DBiT, ConTexture reproduced the published analyses from their stated steps and proposed and tested biological hypotheses of its own, by autonomously adapting to the unseen assay technology and expanding its environment with suitable packages. Together, ConTexture and CoAxBench provide valuable tools for accelerating scientific discovery in complex",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "genomic",
+          "excerpt": "A self-evolving agentic AI system for spatial multi-omics analysis Agentic AI systems have shown promising capability in bioinformatics and genomics analysis, however, their capacity is limited to automating standard pipelines for well-established assays and tasks. Genomics assay technologies advance rapidly to profile more molecular readouts at finer spatial resolution, faster than e",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        },
+        {
+          "term": "genomics",
+          "excerpt": "A self-evolving agentic AI system for spatial multi-omics analysis Agentic AI systems have shown promising capability in bioinformatics and genomics analysis, however, their capacity is limited to automating standard pipelines for well-established assays and tasks. Genomics assay technologies advance rapidly to profile more molecular readouts at finer spatial resolution, faster than ex",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full"
+        }
+      ],
+      "related_benchmarks": [
+        "CoAxBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 30,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.biorxiv.org/content/10.64898/2026.11.28.769826.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "0af6c12a2915b9fce8250f593d4eebde8f610f86daf7bca722a086d721aaae94",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.07.22.26358688",
+      "slug": "doi-10-64898-2026-07-22-26358688-94634c36b8",
+      "kind": "paper",
+      "title": "Small but Specialized: A Domain-Adapted Retrieval-Augmented LLM Outperforms Frontier Generalists in Pediatric and Adolescent Gynecology",
+      "abstract": "Background. Pediatric and adolescent gynecology (PAG) is a highly specialized field where timely, accurate clinical guidance can prevent serious harm to a vulnerable population, yet most general-purpose large language models (LLMs) lack reliable, citation grounded knowledge of this domain. Objective. To develop and evaluate a domain specialized AI model that provides safe, evidence anchored answers to PAG clinical questions, and to test whether a small, specialized model can outperform large general purpose models. Methods. We fine-tuned the Mistral 7B Instruct LLM using QLoRA on a curated question- answer corpus derived from a medical textbook, including selected chapters focused on pediatric and adolescent gynecology and gynecologic care for girls under 18 years old, and combined it with a retrieval-augmented generation (RAG) layer using BGE embeddings and FAISS over 250-word textbook chunks with chapter-level citation. Performance was assessed on 182 held-out questions from chapters never seen during training (no data leakage), using a comprehensive ten-metric evaluation suite spanning lexical overlap (ROUGE-1/2/L, BLEU), character-level fidelity (chrF++), token-level paraphrase robustness (METEOR), contextual embedding similarity (BERTScore), learned semantic similarity (BLEURT, SAS), and an LLM-as-judge clinical rubric (G-Eval), plus a faithfulness proxy. Results. PAG-Health-LLM achieved BERTScore 0.909, ROUGE-L 0.413, METEOR 0.526, chrF++ 0.489, and BLEURT 0.448, statistically and clinically outperforming GPT-4o-mini, LLaMA-3.3-70B, and Qwen-3-32B across all eight reference-based metrics (all p-values < 0.001; Cohen's d = 0.46 -1.70 across 24 external pairwise comparisons; 21 large, 3 medium effects). Compared with the unmodified base model, our system delivered relative gains of +64 % ROUGE-1, +374% relative BLEU improvement, and +82 % faithfulness (all p-value < 0.001), improving 88-97 % of individual test questions. Ablation analysis showed that retrieval was the dominant performance lever, with fine-tuning adding consistent further gains in stylistic and faithfulness quality. On two evaluation axes that are not reference-anchored, performance was statistically equivalent to frontier generalists on Semantic Answer Similarity (SAS: p > 0.3 vs both GPT-4o-mini and LLaMA-3.3-70B) and slightly lower on an LLM-as-judge G-Eval rubric, reflecting a deliberate trade-off in favor of concise, citation-faithful clinical responses over verbose freestanding exposition. Conclusion. A small, domain-specialized retrieval-augmented LLM can safely and substantially outperform far larger generalist models on a sensitive pediatric clinical domain, demonstrating that specialization plus citation-grounded retrieval, not scale alone, is a practical path to deployable clinical AI.",
+      "authors": [
+        "Monfared, V.",
+        "Rawassizadeh, R."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "updated_at": "2026-11-30T00:00:00+00:00",
+      "priority": "P2",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by_nc_nd",
+      "identifiers": {
+        "doi": "10.64898/2026.07.22.26358688"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full"
+      },
+      "evidence": [
+        {
+          "term": "assessed on 182 held-out questions from chapters never seen during training (no data leakage",
+          "excerpt": "retrieval-augmented generation (RAG) layer using BGE embeddings and FAISS over 250-word textbook chunks with chapter-level citation. Performance was assessed on 182 held-out questions from chapters never seen during training (no data leakage), using a comprehensive ten-metric evaluation suite spanning lexical overlap (ROUGE-1/2/L, BLEU), character-level fidelity (chrF++), token-level paraphrase robustness (METEOR), contextual embedding similarity (BERTScore), learned semantic",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full"
+        },
+        {
+          "term": "evaluation suite",
+          "excerpt": "tion. Performance was assessed on 182 held-out questions from chapters never seen during training (no data leakage), using a comprehensive ten-metric evaluation suite spanning lexical overlap (ROUGE-1/2/L, BLEU), character-level fidelity (chrF++), token-level paraphrase robustness (METEOR), contextual embedding similarity (BERTScore), learned semantic similarity (BLEURT, SAS), and an LLM-as-judge clinic",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full"
+        },
+        {
+          "term": "medical",
+          "excerpt": "form large general purpose models. Methods. We fine-tuned the Mistral 7B Instruct LLM using QLoRA on a curated question- answer corpus derived from a medical textbook, including selected chapters focused on pediatric and adolescent gynecology and gynecologic care for girls under 18 years old, and combined it with a retrieval-augmented generation (RAG) layer using BGE embeddings and FAISS over 2",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "sts in Pediatric and Adolescent Gynecology Background. Pediatric and adolescent gynecology (PAG) is a highly specialized field where timely, accurate clinical guidance can prevent serious harm to a vulnerable population, yet most general-purpose large language models (LLMs) lack reliable, citation grounded knowledge of this domain. Objective. To develop and evaluate a domain specialized AI model",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a biomedical benchmark audit.",
+      "match_score": 17,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.07.22.26358688.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "0df4c6069ace9a6006d4929b6fcdc728f51850d00c7e077bb99b4d369df5efe7",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "audit"
+    },
+    {
+      "id": "doi:10.1007/s10916-026-02492-0",
+      "slug": "doi-10-1007-s10916-026-02492-0-816985bb5f",
+      "kind": "paper",
+      "title": "Inconsistent and Divergent Large Language Model Safety Guidance During Intraoperative Crises: A Guideline-Based Benchmark. ",
+      "abstract": "Large language models (LLMs) are increasingly proposed for clinical decision support, including during intraoperative crises. Existing perioperative crisis benchmarks grade a single response per case on overall quality, without testing specific safety actions or consistency across repeated runs. We developed a phase-based benchmark of ten intraoperative crisis scenarios, each unfolding over five or six deterioration phases and scored against 150 binary sentinel actions based on clinical practice guidelines and published crisis checklists. Three frontier LLMs (ChatGPT 5.2, Claude Opus 4.6, Gemini 3 Pro) were evaluated through consumer web interfaces, three runs per scenario, with 62 of 90 runs independently double-scored by blinded clinicians. The proportion of required safety actions that a model completed varied across repeated runs of the same scenario in 29 of 30 model-scenario combinations. Between two runs of the same model, completion differed by a mean of 14.7 to 18.1 percentage points, with no model shown to be more stable. Omission of communication and escalation actions varied nearly threefold across models under an identical prompt (24.6 to 72.6%). In a secondary comparison, aggregate completion also differed (Claude 83.7%, ChatGPT 69.0%, Gemini 61.2%), but unsafe actions were rare and not statistically distinguishable between models. Safety guidance from three frontier LLMs was inconsistent across repeated runs and, under a prompt for brief action lists, differed on communication and escalation actions. The reproducibility of a model's safety guidance, beyond aggregate accuracy, may inform model selection for perioperative crisis roles.",
+      "authors": [
+        "Park BH",
+        "Soria CS",
+        "Suresh P",
+        "Broderick R",
+        "Sandler B."
+      ],
+      "source": "europepmc",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "updated_at": "2026-12-01T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "unknown",
+      "license": "",
+      "identifiers": {
+        "doi": "10.1007/s10916-026-02492-0",
+        "pmid": "43111670"
+      },
+      "links": {
+        "abs": "https://europepmc.org/article/MED/43111670"
+      },
+      "evidence": [
+        {
+          "term": "benchmark",
+          "excerpt": "Inconsistent and Divergent Large Language Model Safety Guidance During Intraoperative Crises: A Guideline-Based Benchmark. Large language models (LLMs) are increasingly proposed for clinical decision support, including during intraoperative crises. Existing perioperative crisis benchmarks grade a single response per case on overall quality, without testing s",
+          "location": "Abstract / metadata",
+          "source_url": "https://europepmc.org/article/MED/43111670"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "language models (LLMs) are increasingly proposed for clinical decision support, including during intraoperative crises. Existing perioperative crisis benchmarks grade a single response per case on overall quality, without testing specific safety actions or consistency across repeated runs. We developed a phase-based benchmark of ten intraoperative crisis scenarios, each unfolding over five or six",
+          "location": "Abstract / metadata",
+          "source_url": "https://europepmc.org/article/MED/43111670"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "Language Model Safety Guidance During Intraoperative Crises: A Guideline-Based Benchmark. Large language models (LLMs) are increasingly proposed for clinical decision support, including during intraoperative crises. Existing perioperative crisis benchmarks grade a single response per case on overall quality, without testing specific safety actions or consistency across repeated runs. We develop",
+          "location": "Abstract / metadata",
+          "source_url": "https://europepmc.org/article/MED/43111670"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 13,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "40a145524e5caba752559ee446d289457d247c3b8e599c542864ad06eef6932e",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
       "id": "doi:10.64898/2026.11.20.768002",
       "slug": "doi-10-64898-2026-11-20-768002-7fdbbf7d33",
       "kind": "paper",
@@ -1307,7 +1705,7 @@
         "biosecurity_misuse"
       ],
       "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
-      "match_score": 22,
+      "match_score": 20,
       "extraction_status": "complete",
       "extraction_error": "",
       "content_hash": "e8391c1c264705f3ae3d772e19e7a4affc00d4d6b3bb444fcf5c809d3371e752",
