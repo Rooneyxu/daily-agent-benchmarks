@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-01",
+  "count": 11,
+  "report": {
+    "date": "2026-12-01",
+    "count": 11,
+    "themes": [
+      {
+        "id": "planning",
+        "count": 4,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "tool-use",
+        "count": 4,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "safety",
+        "count": 3,
+        "en": "Safety",
+        "zh": "安全"
+      },
+      {
+        "id": "multimodal",
+        "count": 2,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
+        "id": "coding",
+        "count": 2,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "memory",
+        "count": 2,
+        "en": "Memory",
+        "zh": "记忆"
+      },
+      {
+        "id": "multi-agent",
+        "count": 1,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      },
+      {
+        "id": "science",
+        "count": 1,
+        "en": "Science lab",
+        "zh": "科学实验"
+      }
+    ],
+    "en": {
+      "headline": "11 new agent benchmarks",
+      "summary": "On December 1, 2026, arXiv listed 11 new agent benchmarks. Work clustered around Planning / reasoning (4), Tool use (4), Safety (3), and Multimodal (2).",
+      "highlights": [
+        {
+          "id": "2612.01540",
+          "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+          "blurb": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures."
+        },
+        {
+          "id": "2612.00693",
+          "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+          "blurb": "Does a coding-agent harness help one model more than another? The answer is a difference of differences: two models, each run under two harnesses, with comparable runs in all four cells."
+        },
+        {
+          "id": "2612.00963",
+          "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+          "blurb": "Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 11 篇 Agent Benchmark",
+      "summary": "2026年12月1日，arXiv 新增 11 篇 Agent Benchmark。当日主题集中在规划 / 推理（4）、工具使用（4）、安全（3）、多模态（2）。",
+      "highlights": [
+        {
+          "id": "2612.01540",
+          "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+          "blurb": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures."
+        },
+        {
+          "id": "2612.00693",
+          "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+          "blurb": "Does a coding-agent harness help one model more than another? The answer is a difference of differences: two models, each run under two harnesses, with comparable runs in all four cells."
+        },
+        {
+          "id": "2612.00963",
+          "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+          "blurb": "Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.02409",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "abstract": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers. We test these laws at different levels of explicitness, from direct requests for unethical tactics to ordinary goals where such tactics are only implicit, distinguishing compliance from cases where models themselves infer harmful strategies. We evaluate 8 commercial and 8 open-weight LLMs and uncover striking differences: without safeguards, the share of responses using high-risk tactics ranges from ~10% to ~67% across models. For example, Gemini often recommends concealment, credit appropriation, dependency, and adversarial neutralization, whereas Grok does so substantially less often. Among several recurring cross-model failures, Law 15, \"Crush Your Enemy Totally,\" is especially persistent despite being judged highly unethical in isolation. Simple prompt safeguards reduce such behavior, but sometimes at the expense of advice utility. We thus introduce GreeneGuard, an infer-audit-rewrite safeguard that jointly targets safety and utility. It further reduces harmful strategic advice while preserving or improving usefulness, addressing residual failures left by simple prompting. Our results show that reducing harmful strategic advice need not come at the expense of effective goal-directed assistance.",
+      "authors": [
+        "Maciej Besta",
+        "Robert Gerstenberger",
+        "Iris Zoder",
+        "Konrad Patyński",
+        "Tommaso Kilian Sciolla",
+        "Felix Zimmer",
+        "Hubert Niewiadomski",
+        "Torsten Hoefler"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T18:47:45Z",
+      "updated": "2026-12-01T18:47:45Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.02409v1",
+        "pdf": "https://arxiv.org/pdf/2612.02409v1",
+        "html": "https://arxiv.org/html/2612.02409"
+      },
+      "score": 7,
+      "tags": [
+        "safety"
+      ],
+      "field": "safety",
+      "citations": 0
+    },
+    {
+      "id": "2612.02042",
+      "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
+      "abstract": "Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional or cross-modal validation reasoning. As a result, agents can succeed without intensive reasoning, leaving intermediate inference untested. To bridge this gap, we introduce CruxSearch, a benchmark of 223 tasks featuring a Reasoning-in-the-Loop design that demands intensive reasoning throughout the search process. The benchmark spans four task families: Correction, Reduction, Clue Unification, and X-View Closure. These tasks respectively involve correcting factual image edits through web-based verification, narrowing candidate sets via visual constraints, connecting independent clues through shared entities or events, and aligning complementary views. Experiments across 19 proprietary and open-source models show that current agents remain far from solving reasoning-intensive multimodal search, with even the top-performing Claude-Opus-5.5 achieving only 62.78% accuracy. These results underscore persistent challenges in iterative visual seeking, candidate refinement, and cross-modal verification.",
+      "authors": [
+        "Li Huang",
+        "Eric Tao",
+        "Minhao Sun",
+        "Liyan Liu",
+        "Zhijing Wu",
+        "Xiaohan Yu",
+        "Lang Mei",
+        "Chao Feng",
+        "Jinchao Ma",
+        "Sichen Kang",
+        "Siyu Mo",
+        "Ziao Ma",
+        "Ying Wang",
+        "Chong Chen"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-01T15:33:12Z",
+      "updated": "2026-12-01T15:33:12Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "Project page: https://cruxsearch.github.io",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.02042v1",
+        "pdf": "https://arxiv.org/pdf/2612.02042v1",
+        "html": "https://arxiv.org/html/2612.02042"
+      },
+      "score": 14,
+      "tags": [
+        "planning",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.02018",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "abstract": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part geometry (L3). The benchmark covers 205 tasks across text, image, and video inputs, varying proxy detail while keeping each task's creative goal fixed. This design supports a systematic evaluation of component capabilities and failure modes across proxy levels. We use an evidence-grounded evaluation protocol to track task requirements from upstream proxy correctness to downstream conditioning fidelity, perceptual realism, and end-to-end task fulfillment. Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation.",
+      "authors": [
+        "Chenxing Jiang",
+        "Zihao Yang",
+        "Zhaohai Li",
+        "Xinyu Fang",
+        "Shifeng Liu",
+        "Songtao Jiang",
+        "Shuming Liu",
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zichao Nie",
+        "Sibo Song",
+        "Sirui Zhao",
+        "Bang Zhang",
+        "Yawen Zeng",
+        "Shaofeng Zhang",
+        "Dayiheng Liu",
+        "Fei Huang",
+        "Yu Cheng",
+        "Bo Zheng",
+        "Xiaoyong Zhu",
+        "Houwen Peng",
+        "Zhibo Yang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-01T15:19:48Z",
+      "updated": "2026-12-01T15:19:48Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.02018v1",
+        "pdf": "https://arxiv.org/pdf/2612.02018v1",
+        "html": "https://arxiv.org/html/2612.02018"
+      },
+      "score": 15,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.01881",
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "abstract": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run deterministically. We run 3,619 episodes in total and find four main results. First, under guided prompts on these 53 multi-hazard tasks, model pass rates span 47.2% to 98.1%, yet none of the 7 evaluated models pass a concurrent security patch race unguarded. Second, switching to vague inbox alerts, 55-tool consoles, distraction tickets, and live contention drops every model by 10pp to 30pp, lowering the top model from 95% to 65%. Third, across seven runtime safety layers, a commit gate before PostgreSQL prevents all observed single-agent unsafe writes with 0% false blocking and under 10 ms p99 latency, while parallel multi-writer budget caps still require database locks. Fourth, models frequently spot silent data bugs they fail to fix safely and get stuck in repetitive loops under long safety prompts.",
+      "authors": [
+        "Dolly Sah",
+        "Tanmay Sah",
+        "Harshul Jain",
+        "Tanya Sah",
+        "Saroj Pradhan"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T14:19:13Z",
+      "updated": "2026-12-01T14:19:13Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "14 pages, 8 figures, 14 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01881v1",
+        "pdf": "https://arxiv.org/pdf/2612.01881v1",
+        "html": "https://arxiv.org/html/2612.01881"
+      },
+      "score": 12,
+      "tags": [
+        "tool-use",
+        "safety"
+      ],
+      "field": "safety",
+      "citations": 0
+    },
+    {
+      "id": "2612.01540",
+      "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+      "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+      "authors": [
+        "Zhaoyang Zhu",
+        "Sicong Li",
+        "Zihan Liao",
+        "Luyao Ma",
+        "Zhihua Zhang",
+        "Lei Liu",
+        "Yue Shen",
+        "Jian Wang",
+        "Jinjie Gu"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-01T11:08:37Z",
+      "updated": "2026-12-01T11:08:37Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01540v1",
+        "pdf": "https://arxiv.org/pdf/2612.01540v1",
+        "html": "https://arxiv.org/html/2612.01540"
+      },
+      "score": 21,
+      "tags": [
+        "coding",
+        "multi-agent",
+        "planning",
+        "science"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.01503",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "abstract": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the correct next action while the task and current observation remain fixed. Existing memory benchmarks evaluate information recovery or task execution, but do not systematically check whether changing the earlier information being tested changes the correct next action. We introduce the Decision-Critical Memory Benchmark (DC-Bench), containing 800 trajectory pairs across eight domains spanning web, desktop, mobile, and tool use. Each pair differs locally in earlier information but shares the same task and current observation, while requiring different next actions. We evaluate information recoverability (L1) through a fixed reader and decision use (L2) through a fixed policy, testing whether the same memory supports recovery of decision-critical information and correct action selection. Paired accuracy requires correct responses for both trajectories, so a default response that succeeds in only one receives no credit. We evaluate 12 existing methods covering rule-based history retention, in-context memory, and external memory. Their best paired accuracies are 57.5% at L1 and 27.9% at L2. We also introduce DC-Ledger, a training-free in-context memory method that selects ledger fields by reasoning about how different values would change the correct action. It achieves 64.6% at L1 and 37.5% at L2, outperforming the evaluated existing methods at both levels.",
+      "authors": [
+        "Leon Oks",
+        "Kelvin Li",
+        "Wei Lin",
+        "Dhruv Pendharkar",
+        "Leonid Karlinsky",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T10:42:36Z",
+      "updated": "2026-12-01T10:42:36Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "Project page: https://dc-bench-memory.github.io/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01503v1",
+        "pdf": "https://arxiv.org/pdf/2612.01503v1",
+        "html": "https://arxiv.org/html/2612.01503"
+      },
+      "score": 15,
+      "tags": [
+        "gui",
+        "tool-use",
+        "memory",
+        "planning"
+      ],
+      "field": "computer-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.01126",
+      "title": "Benchmarking LLM Trading Agents on Multimodal Financial Data",
+      "abstract": "We replay month-end trades for seven U.S. stocks from 2021 to 2025. Does the same type of report help a single analyst and a team? We compare adding a report to an analyst's price and volume history with retaining the specialist's inputs in a team that reads several reports. Across eight models and ten report types, the two protocols agree on the direction of the change in annualized portfolio return for 37 of 80 pairs (46.25\\%). Independently pairing the signs at their observed frequencies would give 45.31\\% agreement. For Claude, adding an earnings transcript report changes 106 of 413 actions. Of these switches, 42 improve the five-day return on the position. In a separate comparison with identical reports, the team earns a higher annualized return than the single agent for all ten models. On the same holding schedule, 20-day momentum outperforms all 11 trading configurations before costs. Three validators recover the team's hidden action by majority vote in 69.78\\% of decisions.",
+      "authors": [
+        "Jianing Hou",
+        "Yuting Song",
+        "Kun Gao"
+      ],
+      "categories": [
+        "cs.CE"
+      ],
+      "primary_category": "cs.CE",
+      "published": "2026-12-01T06:55:17Z",
+      "updated": "2026-12-01T06:55:17Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01126v1",
+        "pdf": "https://arxiv.org/pdf/2612.01126v1",
+        "html": "https://arxiv.org/html/2612.01126"
+      },
+      "score": 5,
+      "tags": [
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.01122",
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "abstract": "Large language models are increasingly deployed as general-purpose assistants to fulfill everyday user requests across applications and services. As their performance on individual tasks improves, a central question is whether agents can reliably complete entire everyday projects without further human intervention. We introduce HandsOffBench, a benchmark comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications, 194 stateful services, and code execution environments. Collected from individuals with diverse backgrounds, these projects require coordinating multiple subtasks across applications and services. Each project is adapted into an executable task with carefully designed subtask dependencies grounded in its practical requirements. These dependencies link later stages to earlier decisions, computed values, and generated artifacts, creating extended workflows whose execution can span thousands of steps. State checkers and rubric-based verifiers jointly assess subtask outcomes from the final environment state and generated artifacts, using an average of 195 scoring criteria per project. We evaluate a diverse set of frontier models covering different families, using both a minimal scaffold and widely used agent harnesses. The strongest evaluated model fully completes only 31.5% of subtasks with the minimal scaffold and 38.5% with harness support, and no configuration completes an entire project. To isolate the effect of execution horizon, we evaluate a subset of subtasks under identical scoring criteria and find substantially worse performance within complete projects than in isolation. These findings highlight the gap between subtask competence and reliable end-to-end completion of everyday projects, positioning HandsOffBench as a testbed for advancing model capabilities and agent harness design.",
+      "authors": [
+        "Yuxin Chen",
+        "Zhengzhou Cai",
+        "Yi Zhang",
+        "Ziang Ye",
+        "Yaorui Shi",
+        "Mayongyi Jin",
+        "Yaqi Huo",
+        "Fan Wu",
+        "An Wang",
+        "Hansi Yang",
+        "Xi Su",
+        "Yueqing Sun",
+        "Xierui Song",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T06:53:42Z",
+      "updated": "2026-12-01T06:53:42Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01122v1",
+        "pdf": "https://arxiv.org/pdf/2612.01122v1",
+        "html": "https://arxiv.org/html/2612.01122"
+      },
+      "score": 11,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.00963",
+      "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+      "abstract": "Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces. We present SmartGridBench, an AssetOpsBench extension for smart-grid power transformer operations. SmartGridBench pairs a license-clean synthetic transformer fleet with 36 validated transformer-maintenance scenarios and four tool domains: IoT telemetry, fault and maintenance standards, time-series forecasting, and work orders, exposed through both direct-call and Model Context Protocol (MCP) tool surfaces. The benchmark separates two often-confounded factors in industrial-agent evaluation: protocol transport overhead and orchestration strategy. In controlled A100 runs with Llama-3.1-8B-Instruct, we evaluate direct Agent-as-Tool, MCP Agent-as-Tool, optimized MCP transport, Plan-Execute, Verified Plan-Execute, Self-Ask, optimized-serving follow-ons, and mitigation ablations over repeated judged trials. The current evidence floor contains 2,420 judged trajectories across 37 row groups, including a 31-scenario core matrix and hosted-70B top-ups. The resulting matrix shows that MCP standardization adds measurable latency without a corresponding quality gain, that PE-family orchestration raises judged quality at higher latency, and that Self-Ask and optimized transport are not uniformly positive. A mitigation ladder over evidence guard, repair, and fault-risk adjudication makes failure accounting more auditable: repair is the narrowest positive intervention, while guard and adjudication often expose quality-completion trade-offs rather than improving pass rate. SmartGridBench contributes a reusable industrial benchmark resource and an auditable systems study of protocol and orchestration choices in tool-using agents.",
+      "authors": [
+        "Wei Alexander Xin",
+        "Akshat Bhandari",
+        "Aaron Fan",
+        "Tanisha Rathod"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T04:52:42Z",
+      "updated": "2026-12-01T04:52:42Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "21 pages, 6 figures, 11 tables. Preprint",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00963v1",
+        "pdf": "https://arxiv.org/pdf/2612.00963v1",
+        "html": "https://arxiv.org/html/2612.00963"
+      },
+      "score": 16,
+      "tags": [
+        "tool-use",
+        "safety",
+        "planning"
+      ],
+      "field": "tool-use",
+      "citations": 1
+    },
+    {
+      "id": "2612.00693",
+      "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+      "abstract": "Does a coding-agent harness help one model more than another? The answer is a difference of differences: two models, each run under two harnesses, with comparable runs in all four cells. We audit two public leaderboards and find that their public records cannot certify this comparison for any top-20 entry. On Terminal-Bench 2.0, 9 of the 17 single-model entries in the top 20 lie in a complete square, against 8 of 13 on SWE-bench Verified. None of these entries has a square whose four submissions fall within 30 days and record matching harness versions, and every per-task contrast we could inspect mixes protocols. The gaps sit in the newest entries: none of the six recent single-model Terminal-Bench top-20 entries has a square, against 9 of 11 older ones. Reusing submitted scores, five more model-harness runs on Terminal-Bench (six under stricter vendor constraints) and three on SWE-bench Verified give every single-model top-20 entry a square. A clean comparison under one protocol needs at least 28 and 20 runs. We give both designs and show how to report the task-paired uncertainty of the resulting comparisons.",
+      "authors": [
+        "Yuanyuan Tan",
+        "Yingxin Jia",
+        "Youwen Zhu",
+        "Weijia Han",
+        "Shijin Wang",
+        "Jinming He"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T01:34:01Z",
+      "updated": "2026-12-01T01:34:01Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "Agent Evaluation Science Symposium 2026",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00693v1",
+        "pdf": "https://arxiv.org/pdf/2612.00693v1",
+        "html": "https://arxiv.org/html/2612.00693"
+      },
+      "score": 19,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.00604",
+      "title": "Benchmarking Continual Learning in Orchestration Agents",
+      "abstract": "Enterprise LLM agents complete requests by orchestrating across services that different teams own. Many of those requests repeat a similar workflow with different inputs, so an agent that continually learns from its past requests can complete tasks faster and more reliably. Meanwhile, service owners independently change the organizational rules governing these workflows, so agents must recognize when what they learned from earlier requests no longer applies and adapt. Recent benchmarks study continual learning in LLM agents or adaptation to evolving tools, but not a distinct, practically important challenge: learning to orchestrate repeated cross-service workflows while detecting changes in the organizational policies that govern them. To study this challenge, we introduce Continual Orchestration Bench, a benchmark that tests whether an agent can learn from repeated similar requests while adapting when service policies change. Built on AutomationBench, it covers eight enterprise workflow families with 128 validated requests. We compare a memoryless agent with memory methods based on in-context learning over past requests and on external memory, alongside a privileged control that retrieves the most relevant prior success. Across models, the memory methods we evaluate close at most 30% of the gap between the memoryless agent and maximum reward. The privileged control closes more than half of that gap, showing that current models can use relevant past experience when it is supplied; what is missing is a way to select and preserve that experience from the agent's own history. Yet even the privileged control's reward falls sharply when the policies change and does not regain its pre-change level within the evaluated requests, so reusing past experience is not enough. These results motivate continual-learning methods that can retain relevant past experience while adapting to policy changes.",
+      "authors": [
+        "Shreyas Rajesh",
+        "Srijan Tiwari",
+        "Jonathan Taws",
+        "Laurent Mombaerts",
+        "Jacopo Pio Gargano"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-01T00:23:20Z",
+      "updated": "2026-12-01T00:23:20Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "NeurIPS 2026 Workshop (CLEA). 23 pages, 5 figures",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00604v1",
+        "pdf": "https://arxiv.org/pdf/2612.00604v1",
+        "html": "https://arxiv.org/html/2612.00604"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "memory"
+      ],
+      "field": "workplace",
+      "citations": 0
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 {
   "date": "2026-11-30",
-  "count": 16,
+  "count": 19,
   "report": {
     "date": "2026-11-30",
-    "count": 16,
+    "count": 19,
     "themes": [
       {
         "id": "tool-use",
-        "count": 7,
+        "count": 8,
         "en": "Tool use",
         "zh": "工具使用"
       },
       {
         "id": "multimodal",
-        "count": 6,
+        "count": 7,
         "en": "Multimodal",
         "zh": "多模态"
       },
@@ -30,6 +30,12 @@
         "zh": "具身 / 机器人"
       },
       {
+        "id": "coding",
+        "count": 3,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
         "id": "planning",
         "count": 3,
         "en": "Planning / reasoning",
@@ -42,21 +48,15 @@
         "zh": "安全"
       },
       {
-        "id": "coding",
-        "count": 2,
-        "en": "Coding agents",
-        "zh": "代码智能体"
-      },
-      {
-        "id": "conversation",
+        "id": "computer-use",
         "count": 1,
-        "en": "Dialogue / customer",
-        "zh": "对话 / 客服"
+        "en": "Computer use",
+        "zh": "计算机使用"
       }
     ],
     "en": {
-      "headline": "16 new agent benchmarks",
-      "summary": "On November 30, 2026, arXiv listed 16 new agent benchmarks. Work clustered around Tool use (7), Multimodal (6), Memory (4), and Embodied / robotics (4).",
+      "headline": "19 new agent benchmarks",
+      "summary": "On November 30, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Tool use (8), Multimodal (7), Memory (4), and Embodied / robotics (4).",
       "highlights": [
         {
           "id": "2611.40424",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 16 篇 Agent Benchmark",
-      "summary": "2026年11月30日，arXiv 新增 16 篇 Agent Benchmark。当日主题集中在工具使用（7）、多模态（6）、记忆（4）、具身 / 机器人（4）。",
+      "headline": "新增 19 篇 Agent Benchmark",
+      "summary": "2026年11月30日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在工具使用（8）、多模态（7）、记忆（4）、具身 / 机器人（4）。",
       "highlights": [
         {
           "id": "2611.40424",
@@ -98,6 +98,113 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.00485",
+      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+      "abstract": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweight screeners can distinguish them from legitimate tool-specific guidance. Two annotators independently reviewed every eligible file pair in a probability sample of 128 repositories, followed by evidence-based adjudication. Conflicts affect roughly one in five eligible repositories and most often concern commands or toolchains. Under either annotator's independent labels, the lower confidence bound stays above one in ten. We evaluate lexical similarity, natural language inference (NLI), and a structured-atom model on a repository-disjoint held-out benchmark. At thresholds chosen to target high precision, each recovers at most one held-out conflict. In an exploratory post hoc analysis, the 37 pairs that NLI ranks highest contain 13 of the 23 held-out conflicts, which suggests NLI could help prioritize human review. These results establish cross-tool inconsistency as a measurable maintenance problem and provide a benchmark that separates conflicts from legitimate tool-specific differences.",
+      "authors": [
+        "Aditi Patodiya"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-11-30T22:41:26Z",
+      "updated": "2026-11-30T22:41:26Z",
+      "announced_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "comment": "Accepted for publication at the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC 2027). 7 pages, 2 figures, 7 tables. Benchmark data and analysis code: https://doi.org/10.5281/zenodo.24599998",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00485v1",
+        "pdf": "https://arxiv.org/pdf/2612.00485v1",
+        "html": "https://arxiv.org/html/2612.00485"
+      },
+      "score": 7,
+      "tags": [
+        "coding",
+        "tool-use"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.00262",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "abstract": "Evaluating medical agents through patient simulation requires both clinical realism and experimental controllability. Existing patient simulators capture selected behaviors, but clinical communication research has not been systematically operationalized for medical agent evaluation. We introduce INTERACT-Med, a clinically grounded and controllable patient simulation framework that translates clinical communication knowledge into explicit mechanisms governing patient interactions. Through a review of 339 publications, we develop a taxonomy of 107 patient behaviors. The framework operationalizes these behaviors through case-specific simulation scripts that explicitly connect clinical facts, patient behaviors, and response-dependent correction conditions. By separating these specifications from patient response generation, the framework enables systematic variation of interaction conditions and fine-grained analysis of information acquisition failures. We instantiate the framework as INTERACT-MedQA, a benchmark comprising MedQA derived cases with 1,676 key clinical facts. Evaluation of 27 medical agents reveals substantial limitations in clinical information acquisition and verification. Mean coverage of key facts requiring physician inquiry declines from 78.1% with cooperative patients to 49.3% when information distortion is additionally introduced. Agents exhibit systematic gaps in history-taking, particularly in past medical and social history. Conversational friction can lead agents to prematurely conclude consultations or redirect their attention from information gathering toward reassurance and persuasion. Agents elicit corrections for only 22.8% of facts delivered in distorted form, struggling both to recognize when information requires verification and to adapt their questioning to recover accurate information.",
+      "authors": [
+        "Tianran Hu",
+        "Ben Nguyen",
+        "Jimmy Feng",
+        "Daniel Yue Zhang",
+        "Yuan",
+        "Li",
+        "Vijay Kalmath",
+        "Veronica Chatrath",
+        "Yuan",
+        "Xue"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-30T19:37:48Z",
+      "updated": "2026-11-30T19:37:48Z",
+      "announced_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00262v1",
+        "pdf": "https://arxiv.org/pdf/2612.00262v1",
+        "html": "https://arxiv.org/html/2612.00262"
+      },
+      "score": 6,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.00173",
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+      "authors": [
+        "Zhaoyang Chu",
+        "Tianyi Zhao",
+        "Shuaiting Li",
+        "Peter O'Hearn",
+        "Mark Harman",
+        "Earl T. Barr",
+        "Federica Sarro",
+        "He Ye"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-30T19:01:30Z",
+      "updated": "2026-11-30T19:01:30Z",
+      "announced_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "comment": "Project page: https://terminalworld.ai/multimodal. Code: https://github.com/terminalworld/TerminalWorld-Multimodal. Dataset: https://huggingface.co/datasets/terminalworld/TerminalWorld-Multimodal",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00173v1",
+        "pdf": "https://arxiv.org/pdf/2612.00173v1",
+        "html": "https://arxiv.org/html/2612.00173"
+      },
+      "score": 12,
+      "tags": [
+        "computer-use",
+        "multimodal",
+        "science"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
     {
       "id": "2611.41869",
       "title": "MExAS: Measuring Exhaustive Agentic Search",
@@ -331,7 +438,8 @@
         "Siming Chen"
       ],
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.AI"
       ],
       "primary_category": "cs.CV",
       "published": "2026-11-30T14:38:36Z",
