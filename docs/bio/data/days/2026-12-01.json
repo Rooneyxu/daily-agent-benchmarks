@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-01",
+  "count": 3,
+  "entries": [
+    {
+      "id": "arxiv:2612.01540",
+      "slug": "arxiv-2612-01540-55bb5bfb25",
+      "kind": "paper",
+      "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+      "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+      "authors": [
+        "Zhaoyang Zhu",
+        "Sicong Li",
+        "Zihan Liao",
+        "Luyao Ma",
+        "Zhihua Zhang",
+        "Lei Liu",
+        "Yue Shen",
+        "Jian Wang",
+        "Jinjie Gu"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T11:08:37+00:00",
+      "updated_at": "2026-12-01T11:08:37+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.01540"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01540v1",
+        "pdf": "https://arxiv.org/pdf/2612.01540v1",
+        "code": "https://github.com/SWE-agent/mini-swe-agent",
+        "html": "https://arxiv.org/html/2612.01540"
+      },
+      "evidence": [
+        {
+          "term": "benchmark",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benc",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "g Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}},",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "biomedical",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer f",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, r",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "Pathology",
+          "excerpt": "m ) and Oncology Genomics & Single-Cell (2 tasks, e.g., scanpy ); (ii) physiological signals and medical imaging , spanning Medical Imaging & Digital Pathology (15 tasks across 8 repositories, e.g., pydicom , MONAI , dwv ), Neurophysiology & Neuroimaging (11 tasks, e.g., mne-python , nilearn ), Cardiopulmonary, Autonomic & Movement Physiology (10 tasks, e.g., NeuroKit , wfdb-python ), and Sleep M",
+          "location": "Breadth Across Translational Biomedical Scales.",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "biomedical agent",
+          "excerpt": "ns without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositor",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "multi-agent",
+          "excerpt": "ss \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        }
+      ],
+      "related_benchmarks": [
+        "ScienceAgentBench",
+        "BixBench",
+        "SWE-PolyBench",
+        "MLAgentBench",
+        "DiscoveryBench",
+        "PaperBench",
+        "LiveCodeBench",
+        "LAB-Bench"
+      ],
+      "related_agent_url": "../../p/2612.01540.html",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 23,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "be2c713976ee6036eb6cf37c28843439f06a86e547dda72519468a9f728eda97",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2612.01020",
+      "slug": "arxiv-2612-01020-f8778873ad",
+      "kind": "paper",
+      "title": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis",
+      "abstract": "A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of information. We fit a Plackett--Luce model to ranked diagnoses, with disease prevalence and case-specific evidence as covariates. Its evidence coefficient, $γ_{\\mathrm{evidence}}$, measures the change in fitted pairwise log odds per unit evidence contrast at a fixed prevalence contrast. The estimator requires only generated rankings, enabling black-box evaluation. We evaluate 25 open-weight LLMs on 984 cases spanning 82 diseases and nine organ systems. Evidence responsiveness estimated from static rankings correlates with responses to independently varied evidence strength ($r=0.689$) and diagnostic recovery after new findings arrive ($r=0.860$). The coefficient also correlates with top-1 accuracy ($r=0.843$). Across 3,562 CUPCase reports and 22,901 RareArena cases, evidence coefficients correlate with those from the primary benchmark ($r=0.662$ and $r=0.790$, respectively). Changing the referral context shifts 7--50\\% of top-ranked diagnoses across six LLMs, while aggregate accuracy changes by less than 3.3 percentage points per model. These findings show how ranked differentials and controlled interventions can complement diagnostic accuracy in evaluating LLM behavior. Code, data, and an expanded leaderboard of 32 LLMs are publicly available at https://github.com/rdharini2001/DiagRare",
+      "authors": [
+        "Dharini Raghavan",
+        "Amritpal Singh"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T05:41:21+00:00",
+      "updated_at": "2026-12-01T05:41:21+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.01020"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01020v1",
+        "pdf": "https://arxiv.org/pdf/2612.01020v1",
+        "code": "https://github.com/rdharini2001/DiagRare",
+        "data": "https://huggingface.co/datasets/Dharini24/DiagRare_Bench",
+        "html": "https://arxiv.org/html/2612.01020"
+      },
+      "evidence": [
+        {
+          "term": "We introduce DiagRare-Bench",
+          "excerpt": "odels for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of information. We fit a Plackett--Luce model to ranked diagnoses, with disease prevalence and case-specific evidence as covariates. Its evidence coefficient, $γ_{\\mathrm",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "with top-1 accuracy ($r=0.843$). Across 3,562 CUPCase reports and 22,901 RareArena cases, evidence coefficients correlate with those from the primary benchmark ($r=0.662$ and $r=0.790$, respectively). Changing the referral context shifts 7--50\\% of top-ranked diagnoses across six LLMs, while aggregate accuracy changes by less than 3.3 percentage points per model. These findings show how ranked di",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "leaderboard",
+          "excerpt": "show how ranked differentials and controlled interventions can complement diagnostic accuracy in evaluating LLM behavior. Code, data, and an expanded leaderboard of 32 LLMs are publicly available at https://github.com/rdharini2001/DiagRare [[SECTION DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis]] DiagRare-Bench: Separating Disease Priors f",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of informat",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "patient",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "disease",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how lar",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "ternal Links: Document Cited by: §2 . Suma et al. (2022) K. V. Suma, D. Raghavan, and P. Ganesh Deep learning for alzheimer’s disease detection using multimodal MRI-PET fusion . In 2022 4th International Conference on Circuits, Control, Communication and Computing (I4C) , pp. 287–292 . External Links: Document Cited by: §2 . Train (2009) K. E. Train Discrete choice methods with simulation . 2 edit",
+          "location": "References",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        }
+      ],
+      "related_benchmarks": [
+        "CliBench",
+        "MedAgentBench",
+        "DiagBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 25,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "d1b82cc93817bb693f39c807ada99c47f5323dfa2811a7f60c9e9e1690a79dbb",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2612.00768",
+      "slug": "arxiv-2612-00768-1aeefed737",
+      "kind": "paper",
+      "title": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks",
+      "abstract": "Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not reveal whether models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assessing the integration of multiple capabilities in clinical decision-making. All benchmark cases are constructed by dentists, who also provide expert responses for the human baseline. We further introduce a within-case paired protocol using clinician-annotated intermediate facts to examine how models utilize intermediate evidence. Across 17 VLMs, performance remains substantially below the human expert baseline. Atomic scores closely track corresponding composite outputs, while clinician-provided intermediate facts yield output-specific gains. Further experiments reveal persistent limitations of current VLMs in anatomical assignment and response relevance.",
+      "authors": [
+        "Runze Lu",
+        "Lunchen Xie",
+        "Haoyu Wang",
+        "Shuhan Cao",
+        "Jiankun Zhu",
+        "Zehua Jin",
+        "Fan Zhang",
+        "Linxin Yang",
+        "Ye Luo",
+        "Yubo Xu",
+        "Qingjiang Shi"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T02:33:04+00:00",
+      "updated_at": "2026-12-01T02:33:04+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.00768"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00768v1",
+        "pdf": "https://arxiv.org/pdf/2612.00768v1",
+        "html": "https://arxiv.org/html/2612.00768"
+      },
+      "evidence": [
+        {
+          "term": "we present DACE-Bench",
+          "excerpt": "er models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinic",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "we present DACE-Bench, a dental benchmark",
+          "excerpt": "er models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assess",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assess",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not reveal whether models can integrate them in clinical cases, while",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "Vision-Language",
+          "excerpt": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "Pathology",
+          "excerpt": "al digital data set for research in artificial intelligence: the importance of labeling performed by radiologists . Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology 138 ( 1 ), pp. 205–213 . External Links: Document , Link Cited by: §2.3 . [5] S. M. Faizan Ahmed, M. H. Ghori, A. Khalid, A. Nooruddin, N. Adnan, A. Lal, and F. Umer (2025) Annotated intraoral image dataset for dental ca",
+          "location": "References",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        }
+      ],
+      "related_benchmarks": [
+        "MedXpertQA"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 20,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "e805950f6e4967cd61813508317e059d2ab0851ecbae8ccb8a9556d6f451ef66",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    }
+  ]
+}

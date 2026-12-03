@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-02",
+  "count": 4,
+  "entries": [
+    {
+      "id": "arxiv:2612.03266",
+      "slug": "arxiv-2612-03266-a777c84095",
+      "kind": "paper",
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "abstract": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes and final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verified stages: evidence acquisition, source-grounded documentation, decision commitment, and persisted order-ledger state. Evaluating six frontier models and three Qwen3.5-4B checkpoints reveals three systemic gaps: (1) Complete-chart shortcut vs. autonomous inquiry: frontier models saturate at 227--228/228 with pre-supplied labs, yet drop to 107--203/228 when choosing the initial test, span 2/10--9/10 in OpenEMR, and trail a zero-query prior (0.8060 vs. 0.5151--0.6705) on 300-patient eICU inquiry; (2) Unverified order mutation: on 16 standing-order patients, two 27B checkpoints modify 8/16 orders each, yet only 1/8 vs. 4/8 follow retrieving the new report while unretrieved runs cite stale values; and (3) Post-training decoupling: SFT raises 4B autonomous workup completion (153->162/228) while degrading complete-chart grading (162->154/228), with only 1 of 23 newly completed cases gaining both.",
+      "authors": [
+        "Ziqian Wang",
+        "Jinli Suo"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-02T06:46:30+00:00",
+      "updated_at": "2026-12-02T06:46:30+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.03266"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.03266v1",
+        "pdf": "https://arxiv.org/pdf/2612.03266v1",
+        "code": "https://github.com/Daerwang2020/DoctorGym",
+        "data": "https://huggingface.co/datasets/Ziqianwwww/DoctorGym",
+        "html": "https://arxiv.org/html/2612.03266"
+      },
+      "evidence": [
+        {
+          "term": "We introduce DoctorGym, an executable clinical benchmark",
+          "excerpt": "base diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verif",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "creating the largest gap between benchmark",
+          "excerpt": "Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes and final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. W",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "new results. We introduce DoctorGym, an executable clinical benchmark",
+          "excerpt": "nd final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verif",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a c",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmarking",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clin",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "medical",
+          "excerpt": "primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns,",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypo",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        }
+      ],
+      "related_benchmarks": [
+        "MedAgentBench",
+        "SDBench",
+        "PhysicianBench",
+        "MMedAgentBench",
+        "GPAgentBench",
+        "HealthAdminBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 34,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "52844fe18c6e38717b53f81ec3654eeb79a89d2cac05ede1811627027d6f8e29",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.12.02.26369313",
+      "slug": "doi-10-64898-2026-12-02-26369313-816716f2ab",
+      "kind": "paper",
+      "title": "Exploring semantic alignment and faithfulness of small language models in retrieval-augmented generation for patient-informed hearing health questions in Brazilian Portuguese",
+      "abstract": "Small language models (SLMs) may offer a computationally accessible approach to providing hearing-health information, but the contribution of retrieval-augmented generation (RAG) to response quality remains unclear. This exploratory paired study compared semantic alignment and contextual faithfulness of SLM responses to patient-informed hearing-health questions in Brazilian Portuguese. An audiologist formulated 60 questions from six terms identified in interviews with patients with hearing loss. Qwen2.5-7B-Instruct generated responses without retrieval (No-RAG), with Wikipedia (RAG-WP), with Wikidata (RAG-WD), and with both sources (RAG-Combined). Evaluation covered question-answer semantic alignment, faithfulness to retrieved context (RAG conditions only), retrieval performance, and human ratings of health information validity and contextual grounding under masked conditions. Paired Bayesian comparisons showed no clear retrieval advantage for Wikipedia or Wikidata. Semantic alignment favoured RAG-WD and RAG-Combined over No-RAG, and RAG-Combined over RAG-WP, with no clear advantage of RAG-Combined over RAG-WD. Contextual faithfulness favoured RAG-WP and RAG-Combined over RAG-WD, with no demonstrated difference between RAG-WP and RAG-Combined. Human ratings of health information validity and contextual grounding were descriptively higher in the RAG conditions than in No-RAG. Associations between automated metrics and human ratings were not statistically significant after correction. Findings suggest that the contribution of RAG to SLM-generated responses in Brazilian Portuguese depends on the knowledge source and the outcome assessed. No single configuration demonstrated superiority across all outcomes. Evaluation of hearing-health responses may integrate retrieval measures, semantic alignment, contextual faithfulness, and human assessment.",
+      "authors": [
+        "Corrale de Matos, H. G.",
+        "Pereira, L. D. C.",
+        "Alvarenga, K. d. F.",
+        "Pontara da Costa, K. A.",
+        "Jacob, L. C. B."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.12.02.26369313"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full"
+      },
+      "evidence": [
+        {
+          "term": "patient",
+          "excerpt": "Exploring semantic alignment and faithfulness of small language models in retrieval-augmented generation for patient-informed hearing health questions in Brazilian Portuguese Small language models (SLMs) may offer a computationally accessible approach to providing hearing-health information, but the contribution of retrieval-augmented generation (RAG) to",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 7,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "4e59c90ccd24ed7034800ed742e58d22c32d4a799746983e74cbfe0539e99a10",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.30.26369325",
+      "slug": "doi-10-64898-2026-11-30-26369325-362bbd27dd",
+      "kind": "paper",
+      "title": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation",
+      "abstract": "Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artificial intelligence (AI)-assisted decision support for patient-level colonoscopy interpretation compared with single-agent and multi-agent configurations in a retrospective two-centre setting. Methods: We retrospectively reviewed patients who underwent colonoscopy with a paired pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dual-RAG decision-support framework combining intra-patient visual retrieval with external knowledge retrieval was compared with single-agent and multi-agent configurations across five multimodal large language models (GPT-5.2, Claude Sonnet 4.6, Gemini 3.1 Pro Preview, Qwen3.5-Plus, and Doubao-Seed-1.8) under identical decoding and evaluation settings. The primary parameters were entity recall and entity F1 against pathology-report reference standards and the expert-rated overall recommendation score (M6); secondary parameters included precision, inter-rater reliability, and token consumption per case. Results were reported as mean+/-SD, with inter-rater reliability assessed using ICC(2,1) and Pearson correlations. Results: Compared with single-agent and multi-agent configurations, Dual-RAG achieved higher objective agreement (entity recall 0.590+/-0.076 vs 0.196+/-0.049 and 0.185+/-0.045; entity F1 0.578+/-0.047 vs 0.179+/-0.034 and 0.264+/-0.050) and higher expert-rated overall recommendation (M6 5.25+/-1.82 vs 3.35+/-1.54 and 4.23+/-1.62; inter-rater ICC(2,1) 0.846; pairwise Pearson r 0.886-0.933), while consuming fewer tokens per case. Trends were consistent across base models and centres. Conclusion: In this retrospective two-centre evaluation, combining multi-agent task decomposition with intra-patient visual retrieval and external knowledge retrieval improved patient-level colonoscopy decision-support quality across five multimodal large language models.",
+      "authors": [
+        "Wu, T.",
+        "Cheng, Z.",
+        "Zhai, W."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_no",
+      "identifiers": {
+        "doi": "10.64898/2026.11.30.26369325"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+      },
+      "evidence": [
+        {
+          "term": "medical",
+          "excerpt": "red pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dua",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "pathology",
+          "excerpt": "nterpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artif",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "patient",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-suppo",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "multi agent",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 17,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "e6691eb8281b0e96a72ef2d0e182cb8d24c245c870779e267522e42a943df3f7",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.30.26369304",
+      "slug": "doi-10-64898-2026-11-30-26369304-7604207cc9",
+      "kind": "paper",
+      "title": "Retrieval-Augmented Large Language Models for Automated Classification of Clinical Narratives",
+      "abstract": "Background: Clinical narratives recorded in the National Electronic Injury Surveillance System (NEISS) are manually coded to assign diagnosis, body part, and product classifications. Although large language models (LLMs) may offer opportunities to automate this process, it remains unclear whether providing official coding guidance improves classification performance. Methods: We analyzed the complete 2025 NEISS public-use file, comprising 410,201 eligible records. Using 179 paired development cases, we evaluated GPT-6 Luna under three configurations: (1) the code dictionary alone, (2) the code dictionary supplemented with five passages retrieved from the 2025 coding manual using retrieval-augmented generation (RAG), and (3) RAG supplemented with output verification. A separate 25-case pilot included rule-based and conventional text-classification baselines. Model failures and abstentions were classified as errors. For the primary product endpoint, a prediction was considered correct if it matched any recorded product. The primary contrast was the difference between RAG and the LLM-only configuration. Results: End-to-end accuracy for diagnosis, body part, and any recorded product was 0.542, 0.564, and 0.464, respectively, for the LLM-only configuration; 0.609, 0.536, and 0.402 for RAG; and 0.642, 0.592, and 0.469 for verified RAG. Compared with the LLM-only configuration, RAG yielded macro-F1 differences of +0.057 (95% bootstrap interval, -0.038 to 0.146) for diagnosis, -0.030 (-0.084 to 0.036) for body part, and -0.062 (-0.084 to 0.001) for the first recorded product (Product_1); none of these differences was statistically significant after Holm adjustment (adjusted P [&ge;] 0.385). Abstentions, which occurred in 27%-34% of cases, accounted for the majority of errors across systems and classification tasks. Abstention rates were particularly high among patients aged [&ge;] 65 years, affecting 53%-64% of cases in this age group. Furthermore, vector-based retrieval returned the expected coding passage for only 3 of 8 product-related queries. Conclusions: Incorporating retrieved official coding guidance into an LLM-based approach did not consistently improve the classification of NEISS injury narratives. Nevertheless, verified RAG demonstrated modest improvements in overall accuracy across classification tasks. These findings highlight opportunities to further refine LLM-based coding approaches, particularly with respect to reducing abstentions and improving retrieval of product-specific coding guidance.",
+      "authors": [
+        "Ye, J.",
+        "Rasool, M."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.11.30.26369304"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full"
+      },
+      "evidence": [
+        {
+          "term": "clinical",
+          "excerpt": "Retrieval-Augmented Large Language Models for Automated Classification of Clinical Narratives Background: Clinical narratives recorded in the National Electronic Injury Surveillance System (NEISS) are manually coded to assign diagnosis, body part, and product classifications. Although large language models (LLMs) may off",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 7,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "0ecc483ae3850b725fba18c14c87ba2e019f76244ba71148b2ca84a2c3676240",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    }
+  ]
+}

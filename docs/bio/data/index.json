@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T22:56:18Z",
-  "total": 267,
+  "generated_at": "2026-12-03T04:04:49Z",
+  "total": 279,
   "counts": {
     "topics": {
-      "general_text": 105,
-      "biosafety": 21,
-      "experiment_agent": 73,
-      "multimodal": 68
+      "experiment_agent": 76,
+      "general_text": 107,
+      "multimodal": 75,
+      "biosafety": 21
     },
     "contribution_types": {
-      "new_benchmark": 222,
+      "new_benchmark": 234,
       "audit": 20,
       "methodology": 25
     },
     "kinds": {
-      "paper": 267
+      "paper": 279
     },
     "evaluation_contexts": {
-      "beneficial_capability": 246,
+      "beneficial_capability": 258,
       "biosecurity_misuse": 21
     }
   },
@@ -58,49 +58,49 @@
     {
       "source": "arxiv",
       "name": "arXiv",
-      "status": "failed",
-      "started_at": "2026-12-01T22:56:53Z",
-      "finished_at": "2026-12-01T22:56:54Z",
-      "discovered": 0,
-      "published": 0,
-      "error": "Client error '403 Forbidden' for url 'https://export.arxiv.org/api/query?search_query=%28ti%3Abenchmark+OR+ti%3Abench+OR+ti%3A%22evaluation+suite%22%29+AND+%28all%3Abiomedical+OR+all%3Amedical+OR+all%3Aclinical%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "status": "success",
+      "started_at": "2026-12-03T04:05:33Z",
+      "finished_at": "2026-12-03T04:06:09Z",
+      "discovered": 69,
+      "published": 29,
+      "error": ""
     },
     {
       "source": "europepmc",
       "name": "Europe PMC",
-      "status": "success",
-      "started_at": "2026-12-01T22:56:54Z",
-      "finished_at": "2026-12-01T22:58:59Z",
-      "discovered": 99,
-      "published": 56,
-      "error": ""
+      "status": "failed",
+      "started_at": "2026-12-03T04:06:09Z",
+      "finished_at": "2026-12-03T04:07:26Z",
+      "discovered": 0,
+      "published": 0,
+      "error": "The read operation timed out"
     },
     {
       "source": "biorxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-12-01T22:58:59Z",
-      "finished_at": "2026-12-01T23:00:10Z",
-      "discovered": 1189,
-      "published": 96,
+      "started_at": "2026-12-03T04:07:26Z",
+      "finished_at": "2026-12-03T04:11:39Z",
+      "discovered": 1090,
+      "published": 90,
       "error": ""
     },
     {
       "source": "medrxiv",
       "name": "bioRxiv / medRxiv",
       "status": "success",
-      "started_at": "2026-12-01T23:00:10Z",
-      "finished_at": "2026-12-01T23:00:30Z",
-      "discovered": 228,
-      "published": 25,
+      "started_at": "2026-12-03T04:11:39Z",
+      "finished_at": "2026-12-03T04:11:57Z",
+      "discovered": 267,
+      "published": 28,
       "error": ""
     },
     {
       "source": "openreview",
       "name": "OpenReview",
       "status": "failed",
-      "started_at": "2026-12-01T23:00:30Z",
-      "finished_at": "2026-12-01T23:00:30Z",
+      "started_at": "2026-12-03T04:11:57Z",
+      "finished_at": "2026-12-03T04:11:57Z",
       "discovered": 0,
       "published": 0,
       "error": "Client error '400 Bad Request' for url 'https://api2.openreview.net/notes/search?query=benchmark+biology&content=all&sort=tmdate%3Adesc&limit=200'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
@@ -108,14 +108,44 @@
   ],
   "days": [
     {
-      "date": "2026-11-30",
-      "count": 5,
+      "date": "2026-12-02",
+      "count": 4,
       "entry_ids": [
+        "arxiv:2612.03266",
+        "doi:10.64898/2026.12.02.26369313",
+        "doi:10.64898/2026.11.30.26369325",
+        "doi:10.64898/2026.11.30.26369304"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "count": 3,
+      "entry_ids": [
+        "arxiv:2612.01540",
+        "arxiv:2612.01020",
+        "arxiv:2612.00768"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "count": 7,
+      "entry_ids": [
+        "arxiv:2611.41125",
+        "arxiv:2611.40892",
         "doi:10.64898/2026.11.30.26369044",
         "doi:10.64898/2026.11.28.769931",
         "doi:10.64898/2026.11.28.769826",
         "doi:10.64898/2026.07.22.26358688",
         "doi:10.1007/s10916-026-02492-0"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "count": 3,
+      "entry_ids": [
+        "arxiv:2611.39805",
+        "arxiv:2611.39723",
+        "arxiv:2611.39203"
       ]
     },
     {
@@ -1085,6 +1115,737 @@
   ],
   "entries": [
     {
+      "id": "arxiv:2612.03266",
+      "slug": "arxiv-2612-03266-a777c84095",
+      "kind": "paper",
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "abstract": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes and final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verified stages: evidence acquisition, source-grounded documentation, decision commitment, and persisted order-ledger state. Evaluating six frontier models and three Qwen3.5-4B checkpoints reveals three systemic gaps: (1) Complete-chart shortcut vs. autonomous inquiry: frontier models saturate at 227--228/228 with pre-supplied labs, yet drop to 107--203/228 when choosing the initial test, span 2/10--9/10 in OpenEMR, and trail a zero-query prior (0.8060 vs. 0.5151--0.6705) on 300-patient eICU inquiry; (2) Unverified order mutation: on 16 standing-order patients, two 27B checkpoints modify 8/16 orders each, yet only 1/8 vs. 4/8 follow retrieving the new report while unretrieved runs cite stale values; and (3) Post-training decoupling: SFT raises 4B autonomous workup completion (153->162/228) while degrading complete-chart grading (162->154/228), with only 1 of 23 newly completed cases gaining both.",
+      "authors": [
+        "Ziqian Wang",
+        "Jinli Suo"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-02T06:46:30+00:00",
+      "updated_at": "2026-12-02T06:46:30+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.03266"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.03266v1",
+        "pdf": "https://arxiv.org/pdf/2612.03266v1",
+        "code": "https://github.com/Daerwang2020/DoctorGym",
+        "data": "https://huggingface.co/datasets/Ziqianwwww/DoctorGym",
+        "html": "https://arxiv.org/html/2612.03266"
+      },
+      "evidence": [
+        {
+          "term": "We introduce DoctorGym, an executable clinical benchmark",
+          "excerpt": "base diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verif",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "creating the largest gap between benchmark",
+          "excerpt": "Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes and final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. W",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "new results. We introduce DoctorGym, an executable clinical benchmark",
+          "excerpt": "nd final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verif",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a c",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "benchmarking",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clin",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "medical",
+          "excerpt": "primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns,",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypo",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.03266"
+        }
+      ],
+      "related_benchmarks": [
+        "MedAgentBench",
+        "SDBench",
+        "PhysicianBench",
+        "MMedAgentBench",
+        "GPAgentBench",
+        "HealthAdminBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 34,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "52844fe18c6e38717b53f81ec3654eeb79a89d2cac05ede1811627027d6f8e29",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.12.02.26369313",
+      "slug": "doi-10-64898-2026-12-02-26369313-816716f2ab",
+      "kind": "paper",
+      "title": "Exploring semantic alignment and faithfulness of small language models in retrieval-augmented generation for patient-informed hearing health questions in Brazilian Portuguese",
+      "abstract": "Small language models (SLMs) may offer a computationally accessible approach to providing hearing-health information, but the contribution of retrieval-augmented generation (RAG) to response quality remains unclear. This exploratory paired study compared semantic alignment and contextual faithfulness of SLM responses to patient-informed hearing-health questions in Brazilian Portuguese. An audiologist formulated 60 questions from six terms identified in interviews with patients with hearing loss. Qwen2.5-7B-Instruct generated responses without retrieval (No-RAG), with Wikipedia (RAG-WP), with Wikidata (RAG-WD), and with both sources (RAG-Combined). Evaluation covered question-answer semantic alignment, faithfulness to retrieved context (RAG conditions only), retrieval performance, and human ratings of health information validity and contextual grounding under masked conditions. Paired Bayesian comparisons showed no clear retrieval advantage for Wikipedia or Wikidata. Semantic alignment favoured RAG-WD and RAG-Combined over No-RAG, and RAG-Combined over RAG-WP, with no clear advantage of RAG-Combined over RAG-WD. Contextual faithfulness favoured RAG-WP and RAG-Combined over RAG-WD, with no demonstrated difference between RAG-WP and RAG-Combined. Human ratings of health information validity and contextual grounding were descriptively higher in the RAG conditions than in No-RAG. Associations between automated metrics and human ratings were not statistically significant after correction. Findings suggest that the contribution of RAG to SLM-generated responses in Brazilian Portuguese depends on the knowledge source and the outcome assessed. No single configuration demonstrated superiority across all outcomes. Evaluation of hearing-health responses may integrate retrieval measures, semantic alignment, contextual faithfulness, and human assessment.",
+      "authors": [
+        "Corrale de Matos, H. G.",
+        "Pereira, L. D. C.",
+        "Alvarenga, K. d. F.",
+        "Pontara da Costa, K. A.",
+        "Jacob, L. C. B."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.12.02.26369313"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full"
+      },
+      "evidence": [
+        {
+          "term": "patient",
+          "excerpt": "Exploring semantic alignment and faithfulness of small language models in retrieval-augmented generation for patient-informed hearing health questions in Brazilian Portuguese Small language models (SLMs) may offer a computationally accessible approach to providing hearing-health information, but the contribution of retrieval-augmented generation (RAG) to",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 7,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.12.02.26369313.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "4e59c90ccd24ed7034800ed742e58d22c32d4a799746983e74cbfe0539e99a10",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.30.26369325",
+      "slug": "doi-10-64898-2026-11-30-26369325-362bbd27dd",
+      "kind": "paper",
+      "title": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation",
+      "abstract": "Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artificial intelligence (AI)-assisted decision support for patient-level colonoscopy interpretation compared with single-agent and multi-agent configurations in a retrospective two-centre setting. Methods: We retrospectively reviewed patients who underwent colonoscopy with a paired pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dual-RAG decision-support framework combining intra-patient visual retrieval with external knowledge retrieval was compared with single-agent and multi-agent configurations across five multimodal large language models (GPT-5.2, Claude Sonnet 4.6, Gemini 3.1 Pro Preview, Qwen3.5-Plus, and Doubao-Seed-1.8) under identical decoding and evaluation settings. The primary parameters were entity recall and entity F1 against pathology-report reference standards and the expert-rated overall recommendation score (M6); secondary parameters included precision, inter-rater reliability, and token consumption per case. Results were reported as mean+/-SD, with inter-rater reliability assessed using ICC(2,1) and Pearson correlations. Results: Compared with single-agent and multi-agent configurations, Dual-RAG achieved higher objective agreement (entity recall 0.590+/-0.076 vs 0.196+/-0.049 and 0.185+/-0.045; entity F1 0.578+/-0.047 vs 0.179+/-0.034 and 0.264+/-0.050) and higher expert-rated overall recommendation (M6 5.25+/-1.82 vs 3.35+/-1.54 and 4.23+/-1.62; inter-rater ICC(2,1) 0.846; pairwise Pearson r 0.886-0.933), while consuming fewer tokens per case. Trends were consistent across base models and centres. Conclusion: In this retrospective two-centre evaluation, combining multi-agent task decomposition with intra-patient visual retrieval and external knowledge retrieval improved patient-level colonoscopy decision-support quality across five multimodal large language models.",
+      "authors": [
+        "Wu, T.",
+        "Cheng, Z.",
+        "Zhai, W."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_no",
+      "identifiers": {
+        "doi": "10.64898/2026.11.30.26369325"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+      },
+      "evidence": [
+        {
+          "term": "medical",
+          "excerpt": "red pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dua",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "pathology",
+          "excerpt": "nterpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artif",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "patient",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-suppo",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        },
+        {
+          "term": "multi agent",
+          "excerpt": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation Objective: Patient-level colonoscopy interpretation requires integrating many",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 17,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.11.30.26369325.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "e6691eb8281b0e96a72ef2d0e182cb8d24c245c870779e267522e42a943df3f7",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "doi:10.64898/2026.11.30.26369304",
+      "slug": "doi-10-64898-2026-11-30-26369304-7604207cc9",
+      "kind": "paper",
+      "title": "Retrieval-Augmented Large Language Models for Automated Classification of Clinical Narratives",
+      "abstract": "Background: Clinical narratives recorded in the National Electronic Injury Surveillance System (NEISS) are manually coded to assign diagnosis, body part, and product classifications. Although large language models (LLMs) may offer opportunities to automate this process, it remains unclear whether providing official coding guidance improves classification performance. Methods: We analyzed the complete 2025 NEISS public-use file, comprising 410,201 eligible records. Using 179 paired development cases, we evaluated GPT-6 Luna under three configurations: (1) the code dictionary alone, (2) the code dictionary supplemented with five passages retrieved from the 2025 coding manual using retrieval-augmented generation (RAG), and (3) RAG supplemented with output verification. A separate 25-case pilot included rule-based and conventional text-classification baselines. Model failures and abstentions were classified as errors. For the primary product endpoint, a prediction was considered correct if it matched any recorded product. The primary contrast was the difference between RAG and the LLM-only configuration. Results: End-to-end accuracy for diagnosis, body part, and any recorded product was 0.542, 0.564, and 0.464, respectively, for the LLM-only configuration; 0.609, 0.536, and 0.402 for RAG; and 0.642, 0.592, and 0.469 for verified RAG. Compared with the LLM-only configuration, RAG yielded macro-F1 differences of +0.057 (95% bootstrap interval, -0.038 to 0.146) for diagnosis, -0.030 (-0.084 to 0.036) for body part, and -0.062 (-0.084 to 0.001) for the first recorded product (Product_1); none of these differences was statistically significant after Holm adjustment (adjusted P [&ge;] 0.385). Abstentions, which occurred in 27%-34% of cases, accounted for the majority of errors across systems and classification tasks. Abstention rates were particularly high among patients aged [&ge;] 65 years, affecting 53%-64% of cases in this age group. Furthermore, vector-based retrieval returned the expected coding passage for only 3 of 8 product-related queries. Conclusions: Incorporating retrieved official coding guidance into an LLM-based approach did not consistently improve the classification of NEISS injury narratives. Nevertheless, verified RAG demonstrated modest improvements in overall accuracy across classification tasks. These findings highlight opportunities to further refine LLM-based coding approaches, particularly with respect to reducing abstentions and improving retrieval of product-specific coding guidance.",
+      "authors": [
+        "Ye, J.",
+        "Rasool, M."
+      ],
+      "source": "medrxiv",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "updated_at": "2026-12-02T00:00:00+00:00",
+      "priority": "P1",
+      "categories": [
+        "general_text"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "cc_by",
+      "identifiers": {
+        "doi": "10.64898/2026.11.30.26369304"
+      },
+      "links": {
+        "abs": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304",
+        "pdf": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full.pdf",
+        "html": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full"
+      },
+      "evidence": [
+        {
+          "term": "clinical",
+          "excerpt": "Retrieval-Augmented Large Language Models for Automated Classification of Clinical Narratives Background: Clinical narratives recorded in the National Electronic Injury Surveillance System (NEISS) are manually coded to assign diagnosis, body part, and product classifications. Although large language models (LLMs) may off",
+          "location": "Abstract / metadata",
+          "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 7,
+      "extraction_status": "incomplete",
+      "extraction_error": "Client error '429 Too Many Requests' for url 'https://www.medrxiv.org/content/10.64898/2026.11.30.26369304.full'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "content_hash": "0ecc483ae3850b725fba18c14c87ba2e019f76244ba71148b2ca84a2c3676240",
+      "is_seed": false,
+      "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2612.01540",
+      "slug": "arxiv-2612-01540-55bb5bfb25",
+      "kind": "paper",
+      "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+      "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+      "authors": [
+        "Zhaoyang Zhu",
+        "Sicong Li",
+        "Zihan Liao",
+        "Luyao Ma",
+        "Zhihua Zhang",
+        "Lei Liu",
+        "Yue Shen",
+        "Jian Wang",
+        "Jinjie Gu"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T11:08:37+00:00",
+      "updated_at": "2026-12-01T11:08:37+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.01540"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01540v1",
+        "pdf": "https://arxiv.org/pdf/2612.01540v1",
+        "code": "https://github.com/SWE-agent/mini-swe-agent",
+        "html": "https://arxiv.org/html/2612.01540"
+      },
+      "evidence": [
+        {
+          "term": "benchmark",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benc",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "g Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}},",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "biomedical",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer f",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, r",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "Pathology",
+          "excerpt": "m ) and Oncology Genomics & Single-Cell (2 tasks, e.g., scanpy ); (ii) physiological signals and medical imaging , spanning Medical Imaging & Digital Pathology (15 tasks across 8 repositories, e.g., pydicom , MONAI , dwv ), Neurophysiology & Neuroimaging (11 tasks, e.g., mne-python , nilearn ), Cardiopulmonary, Autonomic & Movement Physiology (10 tasks, e.g., NeuroKit , wfdb-python ), and Sleep M",
+          "location": "Breadth Across Translational Biomedical Scales.",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "biomedical agent",
+          "excerpt": "ns without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositor",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        },
+        {
+          "term": "multi-agent",
+          "excerpt": "ss \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01540"
+        }
+      ],
+      "related_benchmarks": [
+        "ScienceAgentBench",
+        "BixBench",
+        "SWE-PolyBench",
+        "MLAgentBench",
+        "DiscoveryBench",
+        "PaperBench",
+        "LiveCodeBench",
+        "LAB-Bench"
+      ],
+      "related_agent_url": "../../p/2612.01540.html",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 23,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "be2c713976ee6036eb6cf37c28843439f06a86e547dda72519468a9f728eda97",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2612.01020",
+      "slug": "arxiv-2612-01020-f8778873ad",
+      "kind": "paper",
+      "title": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis",
+      "abstract": "A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of information. We fit a Plackett--Luce model to ranked diagnoses, with disease prevalence and case-specific evidence as covariates. Its evidence coefficient, $γ_{\\mathrm{evidence}}$, measures the change in fitted pairwise log odds per unit evidence contrast at a fixed prevalence contrast. The estimator requires only generated rankings, enabling black-box evaluation. We evaluate 25 open-weight LLMs on 984 cases spanning 82 diseases and nine organ systems. Evidence responsiveness estimated from static rankings correlates with responses to independently varied evidence strength ($r=0.689$) and diagnostic recovery after new findings arrive ($r=0.860$). The coefficient also correlates with top-1 accuracy ($r=0.843$). Across 3,562 CUPCase reports and 22,901 RareArena cases, evidence coefficients correlate with those from the primary benchmark ($r=0.662$ and $r=0.790$, respectively). Changing the referral context shifts 7--50\\% of top-ranked diagnoses across six LLMs, while aggregate accuracy changes by less than 3.3 percentage points per model. These findings show how ranked differentials and controlled interventions can complement diagnostic accuracy in evaluating LLM behavior. Code, data, and an expanded leaderboard of 32 LLMs are publicly available at https://github.com/rdharini2001/DiagRare",
+      "authors": [
+        "Dharini Raghavan",
+        "Amritpal Singh"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T05:41:21+00:00",
+      "updated_at": "2026-12-01T05:41:21+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.01020"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01020v1",
+        "pdf": "https://arxiv.org/pdf/2612.01020v1",
+        "code": "https://github.com/rdharini2001/DiagRare",
+        "data": "https://huggingface.co/datasets/Dharini24/DiagRare_Bench",
+        "html": "https://arxiv.org/html/2612.01020"
+      },
+      "evidence": [
+        {
+          "term": "We introduce DiagRare-Bench",
+          "excerpt": "odels for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of information. We fit a Plackett--Luce model to ranked diagnoses, with disease prevalence and case-specific evidence as covariates. Its evidence coefficient, $γ_{\\mathrm",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "with top-1 accuracy ($r=0.843$). Across 3,562 CUPCase reports and 22,901 RareArena cases, evidence coefficients correlate with those from the primary benchmark ($r=0.662$ and $r=0.790$, respectively). Changing the referral context shifts 7--50\\% of top-ranked diagnoses across six LLMs, while aggregate accuracy changes by less than 3.3 percentage points per model. These findings show how ranked di",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "leaderboard",
+          "excerpt": "show how ranked differentials and controlled interventions can complement diagnostic accuracy in evaluating LLM behavior. Code, data, and an expanded leaderboard of 32 LLMs are publicly available at https://github.com/rdharini2001/DiagRare [[SECTION DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis]] DiagRare-Bench: Separating Disease Priors f",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (LLMs) weigh these two sources of informat",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "patient",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how large language models (",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "disease",
+          "excerpt": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis A differential diagnosis depends on both the findings of an individual patient and the prevalence of competing diseases. We introduce DiagRare-Bench to quantify how lar",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "ternal Links: Document Cited by: §2 . Suma et al. (2022) K. V. Suma, D. Raghavan, and P. Ganesh Deep learning for alzheimer’s disease detection using multimodal MRI-PET fusion . In 2022 4th International Conference on Circuits, Control, Communication and Computing (I4C) , pp. 287–292 . External Links: Document Cited by: §2 . Train (2009) K. E. Train Discrete choice methods with simulation . 2 edit",
+          "location": "References",
+          "source_url": "https://arxiv.org/html/2612.01020"
+        }
+      ],
+      "related_benchmarks": [
+        "CliBench",
+        "MedAgentBench",
+        "DiagBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 25,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "d1b82cc93817bb693f39c807ada99c47f5323dfa2811a7f60c9e9e1690a79dbb",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2612.00768",
+      "slug": "arxiv-2612-00768-1aeefed737",
+      "kind": "paper",
+      "title": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks",
+      "abstract": "Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not reveal whether models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assessing the integration of multiple capabilities in clinical decision-making. All benchmark cases are constructed by dentists, who also provide expert responses for the human baseline. We further introduce a within-case paired protocol using clinician-annotated intermediate facts to examine how models utilize intermediate evidence. Across 17 VLMs, performance remains substantially below the human expert baseline. Atomic scores closely track corresponding composite outputs, while clinician-provided intermediate facts yield output-specific gains. Further experiments reveal persistent limitations of current VLMs in anatomical assignment and response relevance.",
+      "authors": [
+        "Runze Lu",
+        "Lunchen Xie",
+        "Haoyu Wang",
+        "Shuhan Cao",
+        "Jiankun Zhu",
+        "Zehua Jin",
+        "Fan Zhang",
+        "Linxin Yang",
+        "Ye Luo",
+        "Yubo Xu",
+        "Qingjiang Shi"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-12-01T02:33:04+00:00",
+      "updated_at": "2026-12-01T02:33:04+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2612.00768"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.00768v1",
+        "pdf": "https://arxiv.org/pdf/2612.00768v1",
+        "html": "https://arxiv.org/html/2612.00768"
+      },
+      "evidence": [
+        {
+          "term": "we present DACE-Bench",
+          "excerpt": "er models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinic",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "we present DACE-Bench, a dental benchmark",
+          "excerpt": "er models can integrate them in clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assess",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "clinical cases, while case-level evaluation alone cannot identify capability-specific weaknesses. To bridge this gap, we present DACE-Bench, a dental benchmark with two complementary tiers. The atomic tier comprises 903 cases from 12 public datasets, covering seven capability domains and 21 atomic tasks. The composite tier contains 200 cases from 158 patients across ten clinical scenarios, assess",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not reveal whether models can integrate them in clinical cases, while",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "Vision-Language",
+          "excerpt": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks Vision-language models (VLMs) are increasingly applied to dental image interpretation and clinical decision-making. However, evaluating isolated capabilities does not",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        },
+        {
+          "term": "Pathology",
+          "excerpt": "al digital data set for research in artificial intelligence: the importance of labeling performed by radiologists . Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology 138 ( 1 ), pp. 205–213 . External Links: Document , Link Cited by: §2.3 . [5] S. M. Faizan Ahmed, M. H. Ghori, A. Khalid, A. Nooruddin, N. Adnan, A. Lal, and F. Umer (2025) Annotated intraoral image dataset for dental ca",
+          "location": "References",
+          "source_url": "https://arxiv.org/html/2612.00768"
+        }
+      ],
+      "related_benchmarks": [
+        "MedXpertQA"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 20,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "e805950f6e4967cd61813508317e059d2ab0851ecbae8ccb8a9556d6f451ef66",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.41125",
+      "slug": "arxiv-2611-41125-d084816390",
+      "kind": "paper",
+      "title": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering",
+      "abstract": "Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reasoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured dataset of 88,617 question-evidence instances across 296,348 PubMed records, annotated with four fine-grained evidence states, candidate answers, and granular support and attack links. Through expert review and LLM-based quality filtering, we curate a benchmark of 3,602 questions with verified labels and canonical references. Evaluating eight LLMs across evidence recognition, answering behavior, and reference agreement, we find that models systematically underestimate conflict severity and general reasoning outweighs biomedical specialization. While explicit policy guidance improves surface-level behavior and abstention, substantive conflicts remain a severe bottleneck, with reference agreement reaching only 4.10% to 33.85%. An automated diagnostic analysis reveals that 69.16% of failures stem from a structural refusal to commit to a principal conclusion, exposing an entrenched model bias toward hedging when faced with genuine scientific disagreement.",
+      "authors": [
+        "Jia Zhang",
+        "Tengfei Ma",
+        "Chengrui Xiang",
+        "Xiaofen Ouyang",
+        "Jiarui Lu",
+        "Daojian Zeng",
+        "Xiangxiang Zeng"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-30T13:04:02+00:00",
+      "updated_at": "2026-11-30T13:04:02+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.41125"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.41125v1",
+        "pdf": "https://arxiv.org/pdf/2611.41125v1",
+        "html": "https://arxiv.org/html/2611.41125"
+      },
+      "evidence": [
+        {
+          "term": "we construct a large-scale structured dataset",
+          "excerpt": "asoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured dataset of 88,617 question-evidence instances across 296,348 PubMed records, annotated with four fine-grained evidence states, candidate answers, and granular support and attack links. Through expert review and LLM-based quality filtering, we cura",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reas",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reasoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured d",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "biomedical",
+          "excerpt": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "experimental protocols",
+          "excerpt": "ign isolates multi-source reasoning from retrieval noise, it limits evaluation to concise abstracts rather than full-length articles containing finer experimental protocols and statistical details. Second, our canonical reference answers represent expert-confirmed targets under a reproducible consensus policy; in highly contentious substantive conflicts, alternative interpretations or supplementary conclusion",
+          "location": "Limitations",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "failure diagnosis",
+          "excerpt": "n surface behavioral compliance fail to translate into reliable scientific judgment and instead degrade grounding and internal consistency. Automated failure diagnosis further reveals that 69.16% of failures stem from a structural refusal to commit to a principal conclusion rather than reading miscomprehension, while stronger frontier models shift toward evidence-supported conclusions that diverge from e",
+          "location": "1 Introduction",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        }
+      ],
+      "related_benchmarks": [
+        "PubMedQA",
+        "FaithEval"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 22,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "273454b2cf71c39f45038a30fd40c2a8b11f2c859e91ca95247a1e42c92fc1cd",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.40892",
+      "slug": "arxiv-2611-40892-e43f5c6770",
+      "kind": "paper",
+      "title": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark",
+      "abstract": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+      "authors": [
+        "Iker Moran-Cavero",
+        "Monica Hernandez",
+        "Elvira Mayordomo",
+        "Naiara Artiaga",
+        "Beatriz Cordon",
+        "Elena Garcia-Martin"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-30T10:43:22+00:00",
+      "updated_at": "2026-11-30T10:43:22+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.40892"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.40892v1",
+        "pdf": "https://arxiv.org/pdf/2611.40892v1",
+        "html": "https://arxiv.org/html/2611.40892"
+      },
+      "evidence": [
+        {
+          "term": "we propose a comprehensive benchmark",
+          "excerpt": "vasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkins",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benc",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "disease",
+          "excerpt": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this stud",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "son’s disease (PD) and related neurodegenerative disorders, end-to-end convolutional architectures trained directly on 2D macular structural maps and multimodal retinal views [ 14 ] have proven highly effective in capturing complex, distributed spatial patterns of neuroretinal thinning linked to clinical progression. Recent studies have further explored the diagnostic potential of retinal structur",
+          "location": "2.2 Deep learning and convolutional neural networks using retinal OCT data for neurodegenerative disease analysis",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "pathological",
+          "excerpt": "ate the performance of different machine learning methods on the FastMacula dataset for the classification of healthy controls (HC) against different pathological conditions, including multiple sclerosis (MS), Parkinson’s disease (PD), and Alzheimer’s disease (AD). RNFL GCL-IPL RNFL + GCL-IPL Model AUC AP Acc. F 1 F_{1} -HC F 1 F_{1} -Dataset AUC AP Acc. F 1 F_{1} -HC F 1 F_{1} -Dataset AUC AP Acc",
+          "location": "4 Results",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 16,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "4651706b1f0e31e1292e9d75213ed7a241da328d9bec0636758f88148a440798",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
       "id": "doi:10.64898/2026.11.30.26369044",
       "slug": "doi-10-64898-2026-11-30-26369044-b83ac27aeb",
       "kind": "paper",
@@ -1469,6 +2230,266 @@
       "content_hash": "40a145524e5caba752559ee446d289457d247c3b8e599c542864ad06eef6932e",
       "is_seed": false,
       "topic": "general_text",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.39805",
+      "slug": "arxiv-2611-39805-1eed603141",
+      "kind": "paper",
+      "title": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation",
+      "abstract": "Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity related to intention, cognition, and affect, offering physiological evidence that can complement language and behavioral signals. Recent EEG foundation models learn transferable representations, but their downstream application commonly uses a separate prediction head for each dataset and retains dataset-specific target spaces and protocols. Natural language question offers a shared output format, yet existing evaluations either recast dataset-specific labels through fixed prompts or confine richer question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierarchical EEG understanding task families into three signal-to-answer abstraction levels and supports both closed-ended and open-ended evaluation on a subject-disjoint benchmark split. Experiments with signal-native EEG-language models and waveform-based vision-language models reveal distinct capability profiles across tasks and answer formats, limited zero-shot performance, and substantial gains from supervised adaptation. We will release the dataset, the construction and evaluation protocols, and the baseline results after publication.",
+      "authors": [
+        "Yaojun Hu",
+        "Chunlai Dong",
+        "Chen Zhang",
+        "Xuetian Gao",
+        "Ruijian Xu",
+        "Yuxiang Cai",
+        "Haochao Ying",
+        "Jian Wu",
+        "Jintai Chen"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T15:57:29+00:00",
+      "updated_at": "2026-11-29T15:57:29+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39805"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39805v1",
+        "pdf": "https://arxiv.org/pdf/2611.39805v1",
+        "code": "https://github.com/zai-org/GLM-Edge",
+        "html": "https://arxiv.org/html/2611.39805"
+      },
+      "evidence": [
+        {
+          "term": "We introduce UniEQA",
+          "excerpt": "cher question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierar",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "We introduce UniEQA, a question-conditioned benchmark",
+          "excerpt": "cher question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierarchical EEG understanding task fami",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "benchmarking",
+          "excerpt": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity rel",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "a shared output format, yet existing evaluations either recast dataset-specific labels through fixed prompts or confine richer question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framew",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "vision-language",
+          "excerpt": "h closed-ended and open-ended evaluation on a subject-disjoint benchmark split. Experiments with signal-native EEG-language models and waveform-based vision-language models reveal distinct capability profiles across tasks and answer formats, limited zero-shot performance, and substantial gains from supervised adaptation. We will release the dataset, the construction and evaluation protocols, and the ba",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        }
+      ],
+      "related_benchmarks": [
+        "UniEQA",
+        "NeuralBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 23,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "da454251a1073306e85d96840d5cf7a8f354ef2ea36c911efe24a9084112f44b",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.39723",
+      "slug": "arxiv-2611-39723-81cdd341d1",
+      "kind": "paper",
+      "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+      "abstract": "Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, which do not reflect real-world scenarios in which patients describe symptoms informally. In Bangladesh, people often communicate using a mix of Bangla, English, and transliterated Bangla, frequently alongside medical images such as X-rays or reports. To address this gap, we introduce the first open-ended, multimodal medical QA dataset for the Bangla language ecosystem. Our dataset includes Standard Bangla, transliterated Bangla, English and image-based patient scenarios to better reflect real-world communication. Using this benchmark, we evaluate leading proprietary and open-source LLMs and identify where current models succeed and fail in realistic low-resource healthcare settings. The dataset is available under gated access on Hugging Face Hub at https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA",
+      "authors": [
+        "Rafid Ahmed",
+        "Md. Faiyaz Abdullah Sayeedi",
+        "Fariha Anjum Shifa",
+        "Mir Sazzat Hossain",
+        "Faria Iffat Reshma",
+        "Mahbub E Sobhani",
+        "Md Fahim",
+        "Md Farhad Alam Bhuiyan"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T14:46:20+00:00",
+      "updated_at": "2026-11-29T14:46:20+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39723"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39723v1",
+        "pdf": "https://arxiv.org/pdf/2611.39723v1",
+        "data": "https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA",
+        "html": "https://arxiv.org/html/2611.39723"
+      },
+      "evidence": [
+        {
+          "term": "first open-ended, multimodal medical QA dataset",
+          "excerpt": "x of Bangla, English, and transliterated Bangla, frequently alongside medical images such as X-rays or reports. To address this gap, we introduce the first open-ended, multimodal medical QA dataset for the Bangla language ecosystem. Our dataset includes Standard Bangla, transliterated Bangla, English and image-based patient scenarios to better reflect real-world communication. Using this benchmark, we evaluate leading proprietary and",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, which do not reflect real-world scenarios in which patients describe symptoms informally. In Bangladesh, people often communicate using a mix of Bangla, English, and transliterated Ban",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "medical",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "healthcare",
+          "excerpt": "t from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, whi",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "patient",
+          "excerpt": "rge Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "Multimodal",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        }
+      ],
+      "related_benchmarks": [
+        "BanTMedQA",
+        "MedMCQA",
+        "MedExQA",
+        "EHRNoteQA",
+        "BanglaMedQA",
+        "BanglaMMedBench",
+        "BanglaMedVQA",
+        "VQA"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 25,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "992ff4b7c5a83d4a9eaba14415e94df9552881291590543312b51d60bb8a52f3",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.39203",
+      "slug": "arxiv-2611-39203-8d39a08601",
+      "kind": "paper",
+      "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+      "abstract": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available.",
+      "authors": [
+        "Pedro Henrique Oliveira Silva"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T01:15:42+00:00",
+      "updated_at": "2026-11-29T01:15:42+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39203"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39203v1",
+        "pdf": "https://arxiv.org/pdf/2611.39203v1",
+        "html": "https://arxiv.org/html/2611.39203"
+      },
+      "evidence": [
+        {
+          "term": "We present a leakage-safe benchmark",
+          "excerpt": "machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and ge",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share rec",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "laboratory",
+          "excerpt": "nditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "t or use a learned projector into the LLM, similar in spirit to vision–language bridges such as the Q-Former [ 23 ] and to Time-LLM [ 24 ] . A recent multimodal foundation model for bearings reports above 80% accuracy on most interpolated unseen conditions [ 17 ] . Few of these works evaluate stator current, recording-level splits and calibration under load shift together. [[SECTION Evaluation and",
+          "location": "Foundation models and LLMs for fault diagnosis.",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 12,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "c362bfb5531374f99820306f3584c7e24ab07f33b91578818898aed3bdcc2309",
+      "is_seed": false,
+      "topic": "multimodal",
       "contribution_type": "new_benchmark"
     },
     {

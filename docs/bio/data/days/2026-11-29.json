@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-29",
+  "count": 3,
+  "entries": [
+    {
+      "id": "arxiv:2611.39805",
+      "slug": "arxiv-2611-39805-1eed603141",
+      "kind": "paper",
+      "title": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation",
+      "abstract": "Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity related to intention, cognition, and affect, offering physiological evidence that can complement language and behavioral signals. Recent EEG foundation models learn transferable representations, but their downstream application commonly uses a separate prediction head for each dataset and retains dataset-specific target spaces and protocols. Natural language question offers a shared output format, yet existing evaluations either recast dataset-specific labels through fixed prompts or confine richer question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierarchical EEG understanding task families into three signal-to-answer abstraction levels and supports both closed-ended and open-ended evaluation on a subject-disjoint benchmark split. Experiments with signal-native EEG-language models and waveform-based vision-language models reveal distinct capability profiles across tasks and answer formats, limited zero-shot performance, and substantial gains from supervised adaptation. We will release the dataset, the construction and evaluation protocols, and the baseline results after publication.",
+      "authors": [
+        "Yaojun Hu",
+        "Chunlai Dong",
+        "Chen Zhang",
+        "Xuetian Gao",
+        "Ruijian Xu",
+        "Yuxiang Cai",
+        "Haochao Ying",
+        "Jian Wu",
+        "Jintai Chen"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T15:57:29+00:00",
+      "updated_at": "2026-11-29T15:57:29+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39805"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39805v1",
+        "pdf": "https://arxiv.org/pdf/2611.39805v1",
+        "code": "https://github.com/zai-org/GLM-Edge",
+        "html": "https://arxiv.org/html/2611.39805"
+      },
+      "evidence": [
+        {
+          "term": "We introduce UniEQA",
+          "excerpt": "cher question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierar",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "We introduce UniEQA, a question-conditioned benchmark",
+          "excerpt": "cher question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framework. UniEQA integrates 14 public datasets into 1.52M traceable question--answer pairs over 575K EEG segments. It organizes six hierarchical EEG understanding task fami",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "benchmarking",
+          "excerpt": "UniEQA: Benchmarking Hierarchical EEG Understanding through a Unified Question-Answering Formulation Understanding users' intentions and states is important for personalized and interactive Web systems. Electroencephalography (EEG) captures neural activity rel",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "clinical",
+          "excerpt": "a shared output format, yet existing evaluations either recast dataset-specific labels through fixed prompts or confine richer question sets to short clinical EEG segments. Fine-grained comparison across EEG domains and levels of interpretation therefore remains limited. We introduce UniEQA, a question-conditioned benchmark that casts diverse EEG targets within a common question-answering framew",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        },
+        {
+          "term": "vision-language",
+          "excerpt": "h closed-ended and open-ended evaluation on a subject-disjoint benchmark split. Experiments with signal-native EEG-language models and waveform-based vision-language models reveal distinct capability profiles across tasks and answer formats, limited zero-shot performance, and substantial gains from supervised adaptation. We will release the dataset, the construction and evaluation protocols, and the ba",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39805"
+        }
+      ],
+      "related_benchmarks": [
+        "UniEQA",
+        "NeuralBench"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 23,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "da454251a1073306e85d96840d5cf7a8f354ef2ea36c911efe24a9084112f44b",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.39723",
+      "slug": "arxiv-2611-39723-81cdd341d1",
+      "kind": "paper",
+      "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+      "abstract": "Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, which do not reflect real-world scenarios in which patients describe symptoms informally. In Bangladesh, people often communicate using a mix of Bangla, English, and transliterated Bangla, frequently alongside medical images such as X-rays or reports. To address this gap, we introduce the first open-ended, multimodal medical QA dataset for the Bangla language ecosystem. Our dataset includes Standard Bangla, transliterated Bangla, English and image-based patient scenarios to better reflect real-world communication. Using this benchmark, we evaluate leading proprietary and open-source LLMs and identify where current models succeed and fail in realistic low-resource healthcare settings. The dataset is available under gated access on Hugging Face Hub at https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA",
+      "authors": [
+        "Rafid Ahmed",
+        "Md. Faiyaz Abdullah Sayeedi",
+        "Fariha Anjum Shifa",
+        "Mir Sazzat Hossain",
+        "Faria Iffat Reshma",
+        "Mahbub E Sobhani",
+        "Md Fahim",
+        "Md Farhad Alam Bhuiyan"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T14:46:20+00:00",
+      "updated_at": "2026-11-29T14:46:20+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39723"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39723v1",
+        "pdf": "https://arxiv.org/pdf/2611.39723v1",
+        "data": "https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA",
+        "html": "https://arxiv.org/html/2611.39723"
+      },
+      "evidence": [
+        {
+          "term": "first open-ended, multimodal medical QA dataset",
+          "excerpt": "x of Bangla, English, and transliterated Bangla, frequently alongside medical images such as X-rays or reports. To address this gap, we introduce the first open-ended, multimodal medical QA dataset for the Bangla language ecosystem. Our dataset includes Standard Bangla, transliterated Bangla, English and image-based patient scenarios to better reflect real-world communication. Using this benchmark, we evaluate leading proprietary and",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, which do not reflect real-world scenarios in which patients describe symptoms informally. In Bangladesh, people often communicate using a mix of Bangla, English, and transliterated Ban",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "medical",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "healthcare",
+          "excerpt": "t from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, whi",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "patient",
+          "excerpt": "rge Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        },
+        {
+          "term": "Multimodal",
+          "excerpt": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39723"
+        }
+      ],
+      "related_benchmarks": [
+        "BanTMedQA",
+        "MedMCQA",
+        "MedExQA",
+        "EHRNoteQA",
+        "BanglaMedQA",
+        "BanglaMMedBench",
+        "BanglaMedVQA",
+        "VQA"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 25,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "992ff4b7c5a83d4a9eaba14415e94df9552881291590543312b51d60bb8a52f3",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.39203",
+      "slug": "arxiv-2611-39203-8d39a08601",
+      "kind": "paper",
+      "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+      "abstract": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available.",
+      "authors": [
+        "Pedro Henrique Oliveira Silva"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-29T01:15:42+00:00",
+      "updated_at": "2026-11-29T01:15:42+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.39203"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39203v1",
+        "pdf": "https://arxiv.org/pdf/2611.39203v1",
+        "html": "https://arxiv.org/html/2611.39203"
+      },
+      "evidence": [
+        {
+          "term": "We present a leakage-safe benchmark",
+          "excerpt": "machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and ge",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share rec",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "laboratory",
+          "excerpt": "nditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "t or use a learned projector into the LLM, similar in spirit to vision–language bridges such as the Q-Former [ 23 ] and to Time-LLM [ 24 ] . A recent multimodal foundation model for bearings reports above 80% accuracy on most interpolated unseen conditions [ 17 ] . Few of these works evaluate stator current, recording-level splits and calibration under load shift together. [[SECTION Evaluation and",
+          "location": "Foundation models and LLMs for fault diagnosis.",
+          "source_url": "https://arxiv.org/html/2611.39203"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 12,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "c362bfb5531374f99820306f3584c7e24ab07f33b91578818898aed3bdcc2309",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    }
+  ]
+}

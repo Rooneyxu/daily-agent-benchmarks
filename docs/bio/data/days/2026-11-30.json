@@ -1,7 +1,173 @@
 {
   "date": "2026-11-30",
-  "count": 5,
+  "count": 7,
   "entries": [
+    {
+      "id": "arxiv:2611.41125",
+      "slug": "arxiv-2611-41125-d084816390",
+      "kind": "paper",
+      "title": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering",
+      "abstract": "Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reasoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured dataset of 88,617 question-evidence instances across 296,348 PubMed records, annotated with four fine-grained evidence states, candidate answers, and granular support and attack links. Through expert review and LLM-based quality filtering, we curate a benchmark of 3,602 questions with verified labels and canonical references. Evaluating eight LLMs across evidence recognition, answering behavior, and reference agreement, we find that models systematically underestimate conflict severity and general reasoning outweighs biomedical specialization. While explicit policy guidance improves surface-level behavior and abstention, substantive conflicts remain a severe bottleneck, with reference agreement reaching only 4.10% to 33.85%. An automated diagnostic analysis reveals that 69.16% of failures stem from a structural refusal to commit to a principal conclusion, exposing an entrenched model bias toward hedging when faced with genuine scientific disagreement.",
+      "authors": [
+        "Jia Zhang",
+        "Tengfei Ma",
+        "Chengrui Xiang",
+        "Xiaofen Ouyang",
+        "Jiarui Lu",
+        "Daojian Zeng",
+        "Xiangxiang Zeng"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-30T13:04:02+00:00",
+      "updated_at": "2026-11-30T13:04:02+00:00",
+      "priority": "P1",
+      "categories": [
+        "experiment_agent"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.41125"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.41125v1",
+        "pdf": "https://arxiv.org/pdf/2611.41125v1",
+        "html": "https://arxiv.org/html/2611.41125"
+      },
+      "evidence": [
+        {
+          "term": "we construct a large-scale structured dataset",
+          "excerpt": "asoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured dataset of 88,617 question-evidence instances across 296,348 PubMed records, annotated with four fine-grained evidence states, candidate answers, and granular support and attack links. Through expert review and LLM-based quality filtering, we cura",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reas",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "benchmarks",
+          "excerpt": "Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely assume consistent evidence and overlook reasoning reliability under conflict. To systematically evaluate how reliably large language models (LLMs) reason over conflicting scientific evidence, we construct a large-scale structured d",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "biomedical",
+          "excerpt": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering Navigating biomedical research requires synthesizing primary studies that frequently yield divergent conclusions, yet existing multi-source benchmarks largely",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "experimental protocols",
+          "excerpt": "ign isolates multi-source reasoning from retrieval noise, it limits evaluation to concise abstracts rather than full-length articles containing finer experimental protocols and statistical details. Second, our canonical reference answers represent expert-confirmed targets under a reproducible consensus policy; in highly contentious substantive conflicts, alternative interpretations or supplementary conclusion",
+          "location": "Limitations",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        },
+        {
+          "term": "failure diagnosis",
+          "excerpt": "n surface behavioral compliance fail to translate into reliable scientific judgment and instead degrade grounding and internal consistency. Automated failure diagnosis further reveals that 69.16% of failures stem from a structural refusal to commit to a principal conclusion rather than reading miscomprehension, while stronger frontier models shift toward evidence-supported conclusions that diverge from e",
+          "location": "1 Introduction",
+          "source_url": "https://arxiv.org/html/2611.41125"
+        }
+      ],
+      "related_benchmarks": [
+        "PubMedQA",
+        "FaithEval"
+      ],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 22,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "273454b2cf71c39f45038a30fd40c2a8b11f2c859e91ca95247a1e42c92fc1cd",
+      "is_seed": false,
+      "topic": "experiment_agent",
+      "contribution_type": "new_benchmark"
+    },
+    {
+      "id": "arxiv:2611.40892",
+      "slug": "arxiv-2611-40892-e43f5c6770",
+      "kind": "paper",
+      "title": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark",
+      "abstract": "Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkinson's Disease (PD), and Alzheimer's Disease (AD)) from healthy controls (HC). By using an anatomically normalized cohort of 336 subjects acquired under the Fast Macula protocol, we evaluate multiple learning strategies over those en-face maps: traditional machine learning models (XGBoost), convolutional neural networks, variational autoencoders (VAEs) with perceptual loss, and self-supervised Vision Transformers under frozen feature extraction or LoRA fine-tuning strategies. Model evaluation was conducted using a strict nested 5-fold stratified group cross-validation with 10 macro-runs to eliminate data leakage and ensure statistical robustness. Additionally, we complemented the statistical evaluation with Monte Carlo Dropout uncertainty estimation and a qualitative evaluation with two interpretability frameworks (SHAP and Grad-CAM++). Our results demonstrate that GCL-IPL enfaces carry the primary discriminative signal, whereas RNFL alone suffers severe performance degradation in PD and AD. Across all disease cohorts, competitive performance was achieved, reaching peak AUCs of 0.82 for MS, 0.73 for PD, and 0.77 for AD while maintaining low spatial uncertainty ($μ_σ \\leq 9\\%$) under imbalanced scenarios.",
+      "authors": [
+        "Iker Moran-Cavero",
+        "Monica Hernandez",
+        "Elvira Mayordomo",
+        "Naiara Artiaga",
+        "Beatriz Cordon",
+        "Elena Garcia-Martin"
+      ],
+      "source": "arxiv",
+      "published_at": "2026-11-30T10:43:22+00:00",
+      "updated_at": "2026-11-30T10:43:22+00:00",
+      "priority": "P1",
+      "categories": [
+        "multimodal"
+      ],
+      "collection_status": "confirmed",
+      "access_status": "public",
+      "license": "",
+      "identifiers": {
+        "arxiv": "2611.40892"
+      },
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.40892v1",
+        "pdf": "https://arxiv.org/pdf/2611.40892v1",
+        "html": "https://arxiv.org/html/2611.40892"
+      },
+      "evidence": [
+        {
+          "term": "we propose a comprehensive benchmark",
+          "excerpt": "vasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benchmark evaluating 2D high-resolution en-face macular thickness maps of the retinal nerve fiber layer (RNFL) and ganglion cell-inner plexiform complex (GCL-IPL) for the classification of neurodegenerative diseases (Multiple Sclerosis (MS), Parkins",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "benchmark",
+          "excerpt": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this study, we propose a comprehensive benc",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "disease",
+          "excerpt": "Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark Retinal optical coherence tomography (OCT) offers a non-invasive window into the central nervous system providing high-resolution cross-sectional images of the retina close to the optic nerve. In this stud",
+          "location": "Abstract / metadata",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "multimodal",
+          "excerpt": "son’s disease (PD) and related neurodegenerative disorders, end-to-end convolutional architectures trained directly on 2D macular structural maps and multimodal retinal views [ 14 ] have proven highly effective in capturing complex, distributed spatial patterns of neuroretinal thinning linked to clinical progression. Recent studies have further explored the diagnostic potential of retinal structur",
+          "location": "2.2 Deep learning and convolutional neural networks using retinal OCT data for neurodegenerative disease analysis",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        },
+        {
+          "term": "pathological",
+          "excerpt": "ate the performance of different machine learning methods on the FastMacula dataset for the classification of healthy controls (HC) against different pathological conditions, including multiple sclerosis (MS), Parkinson’s disease (PD), and Alzheimer’s disease (AD). RNFL GCL-IPL RNFL + GCL-IPL Model AUC AP Acc. F 1 F_{1} -HC F 1 F_{1} -Dataset AUC AP Acc. F 1 F_{1} -HC F 1 F_{1} -Dataset AUC AP Acc",
+          "location": "4 Results",
+          "source_url": "https://arxiv.org/html/2611.40892"
+        }
+      ],
+      "related_benchmarks": [],
+      "related_agent_url": "",
+      "evaluation_contexts": [
+        "beneficial_capability"
+      ],
+      "classification_reason": "Title or abstract explicitly identifies a new biomedical benchmark, dataset, or evaluation suite.",
+      "match_score": 16,
+      "extraction_status": "complete",
+      "extraction_error": "",
+      "content_hash": "4651706b1f0e31e1292e9d75213ed7a241da328d9bec0636758f88148a440798",
+      "is_seed": false,
+      "topic": "multimodal",
+      "contribution_type": "new_benchmark"
+    },
     {
       "id": "doi:10.64898/2026.11.30.26369044",
       "slug": "doi-10-64898-2026-11-30-26369044-b83ac27aeb",
