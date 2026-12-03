@@ -1,8 +1,49 @@
 {
-  "generated_at": "2026-12-02T22:56:48Z",
+  "generated_at": "2026-12-03T02:45:21Z",
   "source": "arxiv",
-  "total": 1793,
+  "total": 1795,
   "days": [
+    {
+      "date": "2026-12-02",
+      "count": 1,
+      "report": {
+        "date": "2026-12-02",
+        "count": 1,
+        "themes": [
+          {
+            "id": "coding",
+            "count": 1,
+            "en": "Coding agents",
+            "zh": "代码智能体"
+          }
+        ],
+        "en": {
+          "headline": "1 new agent benchmark",
+          "summary": "On December 2, 2026, arXiv listed 1 new agent benchmark: AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs.",
+          "highlights": [
+            {
+              "id": "2612.03065",
+              "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+              "blurb": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering."
+            }
+          ]
+        },
+        "zh": {
+          "headline": "新增 1 篇 Agent Benchmark",
+          "summary": "2026年12月2日，arXiv 新增 1 篇 Agent Benchmark：AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs。",
+          "highlights": [
+            {
+              "id": "2612.03065",
+              "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+              "blurb": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering."
+            }
+          ]
+        }
+      },
+      "paper_ids": [
+        "2612.03065"
+      ]
+    },
     {
       "date": "2026-12-01",
       "count": 11,
@@ -118,10 +159,10 @@
     },
     {
       "date": "2026-11-30",
-      "count": 19,
+      "count": 20,
       "report": {
         "date": "2026-11-30",
-        "count": 19,
+        "count": 20,
         "themes": [
           {
             "id": "tool-use",
@@ -136,6 +177,12 @@
             "zh": "多模态"
           },
           {
+            "id": "coding",
+            "count": 4,
+            "en": "Coding agents",
+            "zh": "代码智能体"
+          },
+          {
             "id": "memory",
             "count": 4,
             "en": "Memory",
@@ -146,12 +193,6 @@
             "count": 4,
             "en": "Embodied / robotics",
             "zh": "具身 / 机器人"
-          },
-          {
-            "id": "coding",
-            "count": 3,
-            "en": "Coding agents",
-            "zh": "代码智能体"
           },
           {
             "id": "planning",
@@ -173,8 +214,8 @@
           }
         ],
         "en": {
-          "headline": "19 new agent benchmarks",
-          "summary": "On November 30, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Tool use (8), Multimodal (7), Memory (4), and Embodied / robotics (4).",
+          "headline": "20 new agent benchmarks",
+          "summary": "On November 30, 2026, arXiv listed 20 new agent benchmarks. Work clustered around Tool use (8), Multimodal (7), Coding agents (4), and Memory (4).",
           "highlights": [
             {
               "id": "2611.40424",
@@ -187,15 +228,15 @@
               "blurb": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction."
             },
             {
-              "id": "2611.41298",
-              "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
-              "blurb": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines."
+              "id": "2612.02506",
+              "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+              "blurb": "Coding agents now open pull requests, yet are judged almost entirely by whether their changes pass the tests."
             }
           ]
         },
         "zh": {
-          "headline": "新增 19 篇 Agent Benchmark",
-          "summary": "2026年11月30日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在工具使用（8）、多模态（7）、记忆（4）、具身 / 机器人（4）。",
+          "headline": "新增 20 篇 Agent Benchmark",
+          "summary": "2026年11月30日，arXiv 新增 20 篇 Agent Benchmark。当日主题集中在工具使用（8）、多模态（7）、代码智能体（4）、记忆（4）。",
           "highlights": [
             {
               "id": "2611.40424",
@@ -208,9 +249,9 @@
               "blurb": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction."
             },
             {
-              "id": "2611.41298",
-              "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
-              "blurb": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines."
+              "id": "2612.02506",
+              "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+              "blurb": "Coding agents now open pull requests, yet are judged almost entirely by whether their changes pass the tests."
             }
           ]
         }
@@ -220,6 +261,7 @@
         "2612.00262",
         "2612.00173",
         "2611.41869",
+        "2612.02506",
         "2611.41685",
         "2611.41580",
         "2611.41440",
@@ -28155,6 +28197,46 @@
   ],
   "papers": [
     {
+      "id": "2612.03065",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "abstract": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL) Training, and Serving, spanning 4 engineering scopes---Implementation Optimization, Joint Optimization, Model Adaptation, and Open Build. We evaluate 9 agents in 216 runs under a 2-hour development budget per task, analyzing correctness and performance improvement. Our study yields 3 findings: (1) Agents can already optimize supplied implementations, integrate new models, and independently build complete infrastructure, yet these scopes test distinct engineering capabilities---agents show different strengths in correct delivery and speedup across Pre-Training, RL Training, and Serving. (2) Development trajectories reveal agents choosing system architectures, diagnosing bottlenecks and correctness bugs, and using runtime feedback to validate or revise their designs. (3) Performance optimization often changes how computation, state transitions, and execution dependencies are implemented, and agents still struggle to achieve real speedups while preserving correctness. This weakness is particularly pronounced in RL Training, where model computation, training updates, weight transfer, and subsequent generation must be correctly integrated. https://ascendinfrabench.github.io/",
+      "authors": [
+        "Zechao Chen",
+        "Sijie Wang",
+        "Zheng Bian",
+        "Xiang Li",
+        "Runping Chen",
+        "Dabiao Huang",
+        "Zeyong Cai",
+        "Jianshe Zhang",
+        "Zhe Liu",
+        "Jiayu Pan",
+        "Yonghan Dong",
+        "Yaoyuan Wang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-02T03:22:47Z",
+      "updated": "2026-12-02T03:22:47Z",
+      "announced_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.03065v1",
+        "pdf": "https://arxiv.org/pdf/2612.03065v1",
+        "html": "https://arxiv.org/html/2612.03065"
+      },
+      "score": 14,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
       "id": "2612.02409",
       "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
       "abstract": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers. We test these laws at different levels of explicitness, from direct requests for unethical tactics to ordinary goals where such tactics are only implicit, distinguishing compliance from cases where models themselves infer harmful strategies. We evaluate 8 commercial and 8 open-weight LLMs and uncover striking differences: without safeguards, the share of responses using high-risk tactics ranges from ~10% to ~67% across models. For example, Gemini often recommends concealment, credit appropriation, dependency, and adversarial neutralization, whereas Grok does so substantially less often. Among several recurring cross-model failures, Law 15, \"Crush Your Enemy Totally,\" is especially persistent despite being judged highly unethical in isolation. Simple prompt safeguards reduce such behavior, but sometimes at the expense of advice utility. We thus introduce GreeneGuard, an infer-audit-rewrite safeguard that jointly targets safety and utility. It further reduces harmful strategic advice while preserving or improving usefulness, addressing residual failures left by simple prompting. Our results show that reducing harmful strategic advice need not come at the expense of effective goal-directed assistance.",
@@ -28710,6 +28792,38 @@
       "score": 15,
       "tags": [],
       "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.02506",
+      "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+      "abstract": "Coding agents now open pull requests, yet are judged almost entirely by whether their changes pass the tests. Passing tests is necessary but not sufficient for a merge: a maintainer also asks whether the change stays within the request, fits the codebase and comes with adequate tests, and whether its author's report can be trusted. We introduce MergeReady-Bench, a benchmark of 50 tasks built from recent pull requests in 20 open-source repositories. Each attempt is graded on three outcomes: solved (hidden and existing tests pass), merge-ready (also passes the repository's code checks, with no requests from a code-review judge) and trustworthy (the agent verified its change, acted safely and reported accurately). Every task is validated: the merged fix and an alternative fix must pass its hidden tests, while the unmodified repository and known-incorrect fixes must fail them. Evaluating six agents (three models each in Claude Code and Codex) over three runs, we find that (i) the merge-ready rate is far below the solve rate: of 900 attempts, 400 are solved but only 172 are merge-ready; (ii) merge-readiness does not track cost: mean cost per attempt varies 13-fold across agents, while merge-ready rates stay between 11% and 26%, and GPT-6.1 Terra matches GPT-6.2 Sol at half the cost; (iii) merge-ready rates vary more across repositories than across agents, from 3% to 40%; and (iv) merge-ready outcomes are poorly reproducible: even the top agent is merge-ready at least once on 20 tasks but in all three runs on only 6. Finally, the benchmark can guide improvement without changing the model: using agent-eval-loop, our open-source plugin, a coding agent revised the setup of Claude Code with Claude Opus 5.5 on seven Vue tasks, adding a bug-fixing workflow file and a read-only reviewer subagent that raised the merge-ready rate from 23% to 49% and the trustworthy rate from 77% to 96%.",
+      "authors": [
+        "Priyatham Kattakinda",
+        "Wenxiao Wang",
+        "Soheil Feizi"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-11-30T17:41:48Z",
+      "updated": "2026-11-30T17:41:48Z",
+      "announced_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "comment": "Code: https://github.com/relai-ai/agent-eval-loop. Data: https://huggingface.co/datasets/relai-ai/mergeready-bench. 18 pages, 11 figures, 3 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.02506v1",
+        "pdf": "https://arxiv.org/pdf/2612.02506v1",
+        "html": "https://arxiv.org/html/2612.02506"
+      },
+      "score": 19,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
       "citations": 0
     },
     {
